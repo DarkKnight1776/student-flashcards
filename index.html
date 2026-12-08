@@ -361,6 +361,160 @@
         text-decoration: underline;
       }
 
+      .words-btn {
+        display: block;
+        width: 100%;
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 550;
+        text-align: left;
+        margin-top: 18px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        border: 1px dashed var(--accent);
+        background: transparent;
+        color: var(--accent);
+        cursor: pointer;
+        transition: background 0.15s ease;
+      }
+      .words-btn:hover {
+        background: var(--accent-soft);
+      }
+      .words-btn .sub {
+        display: block;
+        font-size: 11px;
+        font-weight: 500;
+        color: var(--sub);
+        margin-top: 2px;
+      }
+
+      .ctrl-btn.know-btn {
+        font-size: 13px;
+        padding: 8px 14px;
+        color: var(--sub);
+      }
+
+      .overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: rgba(0, 0, 0, 0.35);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+      .overlay[hidden] {
+        display: none;
+      }
+      .words-panel {
+        background: var(--paper);
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        box-shadow: var(--shadow-lg);
+        width: 100%;
+        max-width: 560px;
+        max-height: 85vh;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      .wp-head {
+        padding: 18px 18px 12px;
+        border-bottom: 1px solid var(--line);
+      }
+      .wp-title {
+        font-size: 17px;
+        font-weight: 650;
+        margin: 0 0 10px;
+      }
+      .wp-search {
+        width: 100%;
+        font-family: inherit;
+        font-size: 14px;
+        padding: 9px 12px;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: var(--bg1);
+        color: var(--ink);
+        outline: none;
+      }
+      .wp-search:focus {
+        border-color: var(--accent);
+      }
+      .wp-list {
+        overflow-y: auto;
+        padding: 6px 10px 12px;
+      }
+      .wp-group-head {
+        position: sticky;
+        top: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: var(--paper);
+        padding: 12px 8px 6px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--sub);
+      }
+      .wp-group-head button {
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 500;
+        text-transform: none;
+        letter-spacing: 0;
+        border: none;
+        background: none;
+        color: var(--accent);
+        cursor: pointer;
+        padding: 0 0 0 10px;
+      }
+      .wp-row {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        padding: 7px 8px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+      .wp-row:hover {
+        background: var(--bg1);
+      }
+      .wp-row input {
+        accent-color: var(--accent);
+        transform: translateY(2px);
+        flex-shrink: 0;
+      }
+      .wp-term {
+        font-weight: 600;
+        font-size: 14px;
+        min-width: 110px;
+      }
+      .wp-def {
+        font-size: 13px;
+        color: var(--sub);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .wp-row.off .wp-term {
+        color: var(--sub);
+        text-decoration: line-through;
+      }
+      .wp-foot {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 18px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        color: var(--sub);
+      }
+
       .loading,
       .error {
         text-align: center;
@@ -372,6 +526,24 @@
   </head>
   <body data-theme="light">
     <div id="app"></div>
+    <div id="wordsOverlay" class="overlay" hidden>
+      <div class="words-panel">
+        <div class="wp-head">
+          <h2 class="wp-title">Choose words</h2>
+          <input
+            id="wpSearch"
+            class="wp-search"
+            type="search"
+            placeholder="Search terms or definitions…"
+          />
+        </div>
+        <div id="wpList" class="wp-list"></div>
+        <div class="wp-foot">
+          <span id="wpCount"></span>
+          <button id="wpDone" class="ctrl-btn primary">Done</button>
+        </div>
+      </div>
+    </div>
 
     <script>
       let allCards = [];
@@ -395,6 +567,28 @@
       }
       let theme = localStorage.getItem(THEME_KEY) || "light";
       let selectedQuizzes = null;
+
+      // Words you've unchecked ("already know"), saved per browser
+      const EXCLUDE_KEY = "ap1-excluded-words";
+      let excluded = new Set();
+      try {
+        excluded = new Set(
+          JSON.parse(localStorage.getItem(EXCLUDE_KEY) || "[]"),
+        );
+      } catch (e) {}
+      let wordsOpen = false;
+
+      function cardKey(c) {
+        return (c.quiz || "Unsorted") + "::" + c.term.trim();
+      }
+      function saveExcluded() {
+        try {
+          localStorage.setItem(EXCLUDE_KEY, JSON.stringify([...excluded]));
+        } catch (e) {}
+      }
+      function isReal(c) {
+        return c.term && c.term.trim() && c.def;
+      }
 
       const app = document.getElementById("app");
 
@@ -432,13 +626,151 @@
         return seen;
       }
 
-      function applyFilter() {
+      function applyFilter(keepPlace) {
+        const current = keepPlace && cards[index] ? cards[index] : null;
         cards = allCards.filter(
-          (c) => selectedQuizzes.has(c.quiz || "Unsorted") && c.term && c.def,
+          (c) =>
+            selectedQuizzes.has(c.quiz || "Unsorted") &&
+            isReal(c) &&
+            !excluded.has(cardKey(c)),
         );
-        index = 0;
-        flipped = false;
+        if (keepPlace) {
+          // stay on the same card if it's still in the deck, otherwise the next one
+          const at = current ? cards.indexOf(current) : -1;
+          if (at >= 0) index = at;
+          else if (index >= cards.length) index = 0;
+        } else {
+          index = 0;
+          flipped = false;
+        }
       }
+
+      function wordCounts() {
+        const pool = allCards.filter(
+          (c) => selectedQuizzes.has(c.quiz || "Unsorted") && isReal(c),
+        );
+        const on = pool.filter((c) => !excluded.has(cardKey(c))).length;
+        return { on, total: pool.length };
+      }
+
+      function setWord(c, include) {
+        const k = cardKey(c);
+        if (include) excluded.delete(k);
+        else excluded.add(k);
+      }
+
+      function knowIt() {
+        if (!cards.length) return;
+        const c = cards[index];
+        setWord(c, false);
+        saveExcluded();
+        cards.splice(index, 1);
+        if (index >= cards.length) index = 0;
+        flipped = false;
+        render();
+      }
+
+      // ---------- Choose words panel ----------
+      const overlay = document.getElementById("wordsOverlay");
+      const wpList = document.getElementById("wpList");
+      const wpSearch = document.getElementById("wpSearch");
+      const wpCount = document.getElementById("wpCount");
+
+      function openWords() {
+        wordsOpen = true;
+        wpSearch.value = "";
+        buildWordList();
+        overlay.hidden = false;
+        wpList.scrollTop = 0;
+      }
+
+      function closeWords() {
+        wordsOpen = false;
+        overlay.hidden = true;
+        applyFilter(true);
+        render();
+      }
+
+      function updateWpCount() {
+        const { on, total } = wordCounts();
+        wpCount.textContent = on + " of " + total + " words in your set";
+        const sub = document.getElementById("wordsSub");
+        if (sub) sub.textContent = on + " of " + total + " checked";
+      }
+
+      function buildWordList() {
+        const quizzes = getQuizList().filter((q) => selectedQuizzes.has(q));
+        wpList.innerHTML = quizzes
+          .map((q) => {
+            const rows = allCards
+              .map((c, i) => ({ c, i }))
+              .filter(({ c }) => (c.quiz || "Unsorted") === q && isReal(c))
+              .map(({ c, i }) => {
+                const on = !excluded.has(cardKey(c));
+                const short = c.def.split("\n")[0];
+                const hay = (c.term + " " + c.def).toLowerCase();
+                return `<label class="wp-row ${on ? "" : "off"}" data-hay="${esc(hay)}">
+                  <input type="checkbox" data-i="${i}" ${on ? "checked" : ""} />
+                  <span class="wp-term">${esc(c.term)}</span>
+                  <span class="wp-def">${esc(short)}</span>
+                </label>`;
+              })
+              .join("");
+            return `<div class="wp-group" data-quiz="${esc(q)}">
+              <div class="wp-group-head">
+                <span>${esc(quizLabel(q))}</span>
+                <span>
+                  <button data-all="${esc(q)}">Check all</button>
+                  <button data-none="${esc(q)}">Uncheck all</button>
+                </span>
+              </div>
+              ${rows}
+            </div>`;
+          })
+          .join("");
+        updateWpCount();
+      }
+
+      wpList.addEventListener("change", (e) => {
+        const box = e.target;
+        if (!box.matches("input[type=checkbox]")) return;
+        setWord(allCards[+box.dataset.i], box.checked);
+        box.closest(".wp-row").classList.toggle("off", !box.checked);
+        saveExcluded();
+        updateWpCount();
+      });
+
+      wpList.addEventListener("click", (e) => {
+        const btn = e.target.closest("button");
+        if (!btn) return;
+        const q = btn.dataset.all || btn.dataset.none;
+        const include = !!btn.dataset.all;
+        // only affects the rows you can see (respects the search box)
+        btn
+          .closest(".wp-group")
+          .querySelectorAll(".wp-row")
+          .forEach((row) => {
+            if (row.style.display === "none") return;
+            const box = row.querySelector("input");
+            box.checked = include;
+            row.classList.toggle("off", !include);
+            setWord(allCards[+box.dataset.i], include);
+          });
+        saveExcluded();
+        updateWpCount();
+      });
+
+      wpSearch.addEventListener("input", () => {
+        const s = wpSearch.value.trim().toLowerCase();
+        wpList.querySelectorAll(".wp-row").forEach((row) => {
+          row.style.display = !s || row.dataset.hay.includes(s) ? "" : "none";
+        });
+      });
+
+      document.getElementById("wpDone").onclick = closeWords;
+      overlay.addEventListener("click", (e) => {
+        if (e.target === overlay) closeWords();
+      });
 
       function toggleQuiz(name) {
         if (selectedQuizzes.has(name)) {
@@ -521,6 +853,7 @@
         const count = cards.length;
         const card = count ? cards[index] : null;
         const quizList = getQuizList();
+        const wc = wordCounts();
 
         app.innerHTML = `
     <div class="header">
@@ -565,10 +898,18 @@
             <button id="nextBtn" class="ctrl-btn arrow-btn" title="Next">&#8594;</button>
           </div>
 
+          <div class="controls" style="margin-top:14px">
+            <button id="knowBtn" class="ctrl-btn know-btn" title="Uncheck this word so it stops showing up">&#10003; I know this one</button>
+          </div>
+
           <p class="hint">Use arrow keys to navigate, space to flip</p>
         `
             : `
-          <div class="empty-state">No quizzes selected — pick at least one on the right.</div>
+          <div class="empty-state">${
+            wc.total
+              ? "Every word in this set is unchecked. Use “Choose words” on the right to add some back."
+              : "No quizzes selected. Pick at least one on the right."
+          }</div>
         `
         }
       </div>
@@ -585,6 +926,10 @@
             .join("")}
         </div>
         <button id="selectAllBtn" class="select-all">Select all</button>
+        <button id="wordsBtn" class="words-btn">
+          Choose words
+          <span id="wordsSub" class="sub">${wc.on} of ${wc.total} checked</span>
+        </button>
       </div>
     </div>
   `;
@@ -594,7 +939,12 @@
           document.getElementById("flipBtn").onclick = flip;
           document.getElementById("prevBtn").onclick = prev;
           document.getElementById("nextBtn").onclick = next;
+          document.getElementById("knowBtn").onclick = knowIt;
         }
+        document.getElementById("wordsBtn").onclick = (e) => {
+          e.stopPropagation();
+          openWords();
+        };
         document.getElementById("gearBtn").onclick = (e) => {
           e.stopPropagation();
           toggleMenu();
@@ -617,6 +967,10 @@
       });
 
       document.addEventListener("keydown", (e) => {
+        if (wordsOpen) {
+          if (e.key === "Escape") closeWords();
+          return;
+        }
         const tag = document.activeElement.tagName;
         if (tag === "INPUT" || tag === "TEXTAREA") return;
         if (e.key === "ArrowRight") next();
