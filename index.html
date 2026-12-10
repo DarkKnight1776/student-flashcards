@@ -622,6 +622,7 @@
       let loadError = false;
       let menuOpen = false;
 
+      const LAB_QUIZ = "Lab Quiz Final";
       const THEME_KEY = "ap1-theme";
       const QUIZ_KEY = "ap1-selected-quizzes";
       const QUIZ_LABELS = {
@@ -736,6 +737,8 @@
           const q = c.quiz || "Unsorted";
           if (!seen.includes(q)) seen.push(q);
         }
+        // Always show the lab button, even before any picture cards exist
+        if (!seen.includes(LAB_QUIZ)) seen.push(LAB_QUIZ);
         return seen;
       }
 
@@ -1030,7 +1033,7 @@
           <div class="empty-state">${
             wc.total
               ? "Every word in this set is unchecked. Use “Choose words” on the right to add some back."
-              : "No quizzes selected. Pick at least one on the right."
+              : "No cards in this set yet. Check back soon."
           }</div>
         `
         }
