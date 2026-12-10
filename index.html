@@ -501,6 +501,18 @@
         overflow: hidden;
         text-overflow: ellipsis;
       }
+      .wp-thumb {
+        flex-shrink: 0;
+        width: 44px;
+        height: 44px;
+        object-fit: cover;
+        border-radius: 8px;
+        align-self: center;
+        border: 1px solid var(--line);
+      }
+      .wp-row.off .wp-thumb {
+        opacity: 0.4;
+      }
       .wp-row.off .wp-term {
         color: var(--sub);
         text-decoration: line-through;
@@ -512,6 +524,62 @@
         padding: 12px 18px;
         border-top: 1px solid var(--line);
         font-size: 13px;
+        color: var(--sub);
+      }
+
+      /* ---------- Picture cards ---------- */
+      .face.pic-face {
+        padding: 40px 16px 16px;
+      }
+      .pic {
+        position: relative;
+        display: inline-block;
+        max-width: 100%;
+        line-height: 0;
+      }
+      .pic img {
+        display: block;
+        max-width: 100%;
+        max-height: 350px;
+        width: auto;
+        height: auto;
+        border-radius: 12px;
+      }
+      .pin {
+        position: absolute;
+        width: 0;
+        height: 0;
+      }
+      .pin svg {
+        position: absolute;
+        left: -64px;
+        top: -42px;
+        width: 66px;
+        height: 44px;
+        overflow: visible;
+      }
+      /* where the arrow's tail comes from: nw (default), ne, sw, se */
+      .pin svg {
+        transform-origin: 64px 42px;
+      }
+      .pin.ne svg {
+        transform: scaleX(-1);
+      }
+      .pin.sw svg {
+        transform: scaleY(-1);
+      }
+      .pin.se svg {
+        transform: scale(-1, -1);
+      }
+      .back-stack {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+      }
+      .face-text.note {
+        font-size: 20px;
+        font-weight: 420;
         color: var(--sub);
       }
 
@@ -579,7 +647,12 @@
       let wordsOpen = false;
 
       function cardKey(c) {
-        return (c.quiz || "Unsorted") + "::" + c.term.trim();
+        return (
+          (c.quiz || "Unsorted") +
+          "::" +
+          c.term.trim() +
+          (c.img ? "::" + c.img : "")
+        );
       }
       function saveExcluded() {
         try {
@@ -587,7 +660,47 @@
         } catch (e) {}
       }
       function isReal(c) {
-        return c.term && c.term.trim() && c.def;
+        return c.term && c.term.trim() && (c.def || c.img);
+      }
+
+      // Purple arrow drawn on top of a picture card. "pin" = [x%, y%] of the
+      // spot the arrow tip touches; "dir" = where the tail comes from (nw/ne/sw/se).
+      const ARROW = `<svg viewBox="0 0 66 44" aria-hidden="true">
+        <path d="M4 4 L52 36" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+        <polygon points="64,42 44,40 54,26" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M4 4 L52 36" stroke="#6f2877" stroke-width="5" stroke-linecap="round"/>
+        <polygon points="64,42 44,40 54,26" fill="#6f2877"/>
+      </svg>`;
+
+      function frontFace(card) {
+        const tag = card.quiz ? " · " + esc(card.quiz) : "";
+        if (!card.img) {
+          return `<span class="face-label">Term${tag}</span>
+                <p class="face-text term">${esc(card.term)}</p>`;
+        }
+        let pin = "";
+        if (Array.isArray(card.pin) && card.pin.length === 2) {
+          const [x, y] = card.pin.map(Number);
+          const dir = ["nw", "ne", "sw", "se"].includes(card.dir)
+            ? card.dir
+            : (y < 25 ? "s" : "n") + (x < 25 ? "e" : "w");
+          pin = `<span class="pin ${dir}" style="left:${x}%;top:${y}%">${ARROW}</span>`;
+        }
+        return `<span class="face-label">What is this?${tag}</span>
+                <div class="pic"><img src="${esc(card.img)}" alt="Diagram with one structure marked" draggable="false" />${pin}</div>`;
+      }
+
+      function backFace(card) {
+        const tag = card.quiz ? " · " + esc(card.quiz) : "";
+        if (!card.img) {
+          return `<span class="face-label">Definition${tag}</span>
+                <p class="face-text def">${esc(card.def)}</p>`;
+        }
+        return `<span class="face-label">Answer${tag}</span>
+                <div class="back-stack">
+                  <p class="face-text term">${esc(card.term)}</p>
+                  ${card.def ? `<p class="face-text note">${esc(card.def)}</p>` : ""}
+                </div>`;
       }
 
       const app = document.getElementById("app");
@@ -707,10 +820,12 @@
               .filter(({ c }) => (c.quiz || "Unsorted") === q && isReal(c))
               .map(({ c, i }) => {
                 const on = !excluded.has(cardKey(c));
-                const short = c.def.split("\n")[0];
-                const hay = (c.term + " " + c.def).toLowerCase();
+                const short =
+                  (c.def || "").split("\n")[0] || (c.img ? "Picture card" : "");
+                const hay = (c.term + " " + (c.def || "")).toLowerCase();
                 return `<label class="wp-row ${on ? "" : "off"}" data-hay="${esc(hay)}">
                   <input type="checkbox" data-i="${i}" ${on ? "checked" : ""} />
+                  ${c.img ? `<img class="wp-thumb" src="${esc(c.img)}" alt="" loading="lazy" />` : ""}
                   <span class="wp-term">${esc(c.term)}</span>
                   <span class="wp-def">${esc(short)}</span>
                 </label>`;
@@ -794,6 +909,15 @@
         try {
           const res = await fetch("cards.json");
           allCards = await res.json();
+
+          // Picture cards (built by `node lab.js` from the photos in img/lab-final/)
+          try {
+            const lab = await fetch("lab-cards.json", { cache: "no-cache" });
+            if (lab.ok) {
+              const list = await lab.json();
+              if (Array.isArray(list)) allCards.push(...list);
+            }
+          } catch (e) {}
 
           const quizList = getQuizList();
           let saved = null;
@@ -881,13 +1005,11 @@
             ? `
           <div class="flip-outer">
             <div id="card" class="card ${flipped ? "flipped" : ""}">
-              <div class="face front">
-                <span class="face-label">Term${card.quiz ? " · " + esc(card.quiz) : ""}</span>
-                <p class="face-text term">${esc(card.term)}</p>
+              <div class="face front ${card.img ? "pic-face" : ""}">
+                ${frontFace(card)}
               </div>
               <div class="face back">
-                <span class="face-label">Definition${card.quiz ? " · " + esc(card.quiz) : ""}</span>
-                <p class="face-text def">${esc(card.def)}</p>
+                ${backFace(card)}
               </div>
             </div>
           </div>
