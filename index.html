@@ -527,7 +527,38 @@
         color: var(--sub);
       }
 
+      /* ---------- Phones: put the study set under the card ---------- */
+      @media (max-width: 700px) {
+        #app {
+          padding: 24px 14px 48px;
+        }
+        .layout {
+          flex-direction: column;
+          align-items: stretch;
+        }
+        .sidebar {
+          width: 100%;
+        }
+        .quiz-list {
+          flex-direction: row;
+          flex-wrap: wrap;
+        }
+        .quiz-btn {
+          flex: 1 1 140px;
+        }
+        .card.pic-card {
+          min-height: 0;
+          height: min(560px, 72vh);
+        }
+        .face.pic-face {
+          padding: 34px 10px 10px;
+        }
+      }
+
       /* ---------- Picture cards ---------- */
+      .card.pic-card {
+        min-height: 572px; /* 40% taller than text cards */
+      }
       .face.pic-face {
         padding: 40px 16px 16px;
       }
@@ -540,7 +571,7 @@
       .pic img {
         display: block;
         max-width: 100%;
-        max-height: 350px;
+        max-height: min(500px, 70vh);
         width: auto;
         height: auto;
         border-radius: 12px;
@@ -1007,7 +1038,7 @@
           card
             ? `
           <div class="flip-outer">
-            <div id="card" class="card ${flipped ? "flipped" : ""}">
+            <div id="card" class="card ${flipped ? "flipped" : ""} ${card.img ? "pic-card" : ""}">
               <div class="face front ${card.img ? "pic-face" : ""}">
                 ${frontFace(card)}
               </div>
