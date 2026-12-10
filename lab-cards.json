@@ -6,6 +6,18 @@
     "img": "img/lab-final/Anterior-funiculus.jpg"
   },
   {
+    "term": "Anterior horn",
+    "def": "Model #36-38",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Anterior-horn.jpg"
+  },
+  {
+    "term": "Anterior median fissure",
+    "def": "Model #25",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Anterior-median-fissure.jpg"
+  },
+  {
     "term": "Central sulcus",
     "def": "Model #5\nDivides frontal vs parietal",
     "quiz": "Lab Quiz Final",
@@ -58,6 +70,12 @@
     "def": "Model #30-33",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Lateral-funiculus.jpg"
+  },
+  {
+    "term": "Lateral horn",
+    "def": "Model #36-38",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Lateral-horn.jpg"
   },
   {
     "term": "Lateral rectus muscle",
