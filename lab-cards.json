@@ -18,6 +18,12 @@
     "img": "img/lab-final/Hypothalamus.jpg"
   },
   {
+    "term": "Iris",
+    "def": "Color",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Iris.jpg"
+  },
+  {
     "term": "Thalamus",
     "def": "Model #19\nIntegrating and relay station for sensory impulses",
     "quiz": "Lab Quiz Final",
