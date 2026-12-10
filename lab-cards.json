@@ -24,6 +24,12 @@
     "img": "img/lab-final/Iris.jpg"
   },
   {
+    "term": "Pupil",
+    "def": "Hole",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Pupil.jpg"
+  },
+  {
     "term": "Thalamus",
     "def": "Model #19\nIntegrating and relay station for sensory impulses",
     "quiz": "Lab Quiz Final",
