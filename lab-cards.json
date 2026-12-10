@@ -84,6 +84,18 @@
     "img": "img/lab-final/Medial-rectus-muscle.jpg"
   },
   {
+    "term": "Medulla oblongata",
+    "def": "Model #37\nAdjusts heart rate, blood vessel diameter, breathing rate",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Medulla-oblongata.jpg"
+  },
+  {
+    "term": "Pons",
+    "def": "Model #36",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Pons.jpg"
+  },
+  {
     "term": "Pupil",
     "def": "Hole",
     "quiz": "Lab Quiz Final",
