@@ -12,6 +12,12 @@
     "img": "img/lab-final/Corpus-callosum.jpg"
   },
   {
+    "term": "External auditory meatus",
+    "def": "External ear; channel",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/External-auditory-meatus.jpg"
+  },
+  {
     "term": "Hypothalamus",
     "def": "Model #21\nProduces hormones that control pituitary; housekeeping: thermoregulation, hunger, thirst",
     "quiz": "Lab Quiz Final",
@@ -28,6 +34,12 @@
     "def": "Color",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Iris.jpg"
+  },
+  {
+    "term": "Lacrimal gland",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Lacrimal-gland.jpg"
   },
   {
     "term": "Lateral rectus muscle",
