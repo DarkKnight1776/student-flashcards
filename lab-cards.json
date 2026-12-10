@@ -1,5 +1,11 @@
 [
   {
+    "term": "Central sulcus",
+    "def": "Model #5\nDivides frontal vs parietal",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Central-sulcus.jpg"
+  },
+  {
     "term": "Cerebellum",
     "def": "Model #35\nCoordinates movement",
     "quiz": "Lab Quiz Final",
@@ -52,6 +58,18 @@
     "def": "Changes shape to focus",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Lens .jpg"
+  },
+  {
+    "term": "Longitudinal fissure",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Longitudinal-fissure.jpg"
+  },
+  {
+    "term": "Malleus",
+    "def": "Middle ear",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Malleus.jpg"
   },
   {
     "term": "Medial rectus muscle",
