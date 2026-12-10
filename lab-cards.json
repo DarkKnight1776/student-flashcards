@@ -30,6 +30,12 @@
     "img": "img/lab-final/Iris.jpg"
   },
   {
+    "term": "Lens",
+    "def": "Changes shape to focus",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Lens .jpg"
+  },
+  {
     "term": "Pupil",
     "def": "Hole",
     "quiz": "Lab Quiz Final",
