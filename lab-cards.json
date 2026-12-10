@@ -1,5 +1,11 @@
 [
   {
+    "term": "Anterior funiculus",
+    "def": "Model #30-33",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Anterior-funiculus.jpg"
+  },
+  {
     "term": "Central sulcus",
     "def": "Model #5\nDivides frontal vs parietal",
     "quiz": "Lab Quiz Final",
@@ -48,6 +54,12 @@
     "img": "img/lab-final/Lacrimal-gland.jpg"
   },
   {
+    "term": "Lateral funiculus",
+    "def": "Model #30-33",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Lateral-funiculus.jpg"
+  },
+  {
     "term": "Lateral rectus muscle",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -90,10 +102,22 @@
     "img": "img/lab-final/Medulla-oblongata.jpg"
   },
   {
+    "term": "Pituitary gland",
+    "def": "Model #25\nProduces hormones",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Pituitary-gland.jpg"
+  },
+  {
     "term": "Pons",
     "def": "Model #36",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Pons.jpg"
+  },
+  {
+    "term": "Posterior funiculus",
+    "def": "Model #30-33",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Posterior-funiculus.jpg"
   },
   {
     "term": "Pupil",
