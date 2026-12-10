@@ -12,6 +12,12 @@
     "img": "img/lab-final/Corpus-callosum.jpg"
   },
   {
+    "term": "Hypothalamus",
+    "def": "Model #21\nProduces hormones that control pituitary; housekeeping: thermoregulation, hunger, thirst",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Hypothalamus.jpg"
+  },
+  {
     "term": "Thalamus",
     "def": "Model #19\nIntegrating and relay station for sensory impulses",
     "quiz": "Lab Quiz Final",
