@@ -18,6 +18,12 @@
     "img": "img/lab-final/Anterior-median-fissure.jpg"
   },
   {
+    "term": "Anterior(ventral) root",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Anterior(ventral)-root.jpg"
+  },
+  {
     "term": "Arbor vitae",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -84,6 +90,18 @@
     "img": "img/lab-final/Corpus-callosum.jpg"
   },
   {
+    "term": "Dorsal root ganglion",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Dorsal-root-ganglion.jpg"
+  },
+  {
+    "term": "Dorsal root",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Dorsal-root.jpg"
+  },
+  {
     "term": "External auditory meatus copy",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -94,6 +112,12 @@
     "def": "External ear; channel",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/External-auditory-meatus.jpg"
+  },
+  {
+    "term": "Gray commisure",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Gray-commisure.jpg"
   },
   {
     "term": "Hypothalamus",
