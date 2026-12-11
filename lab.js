@@ -1,6 +1,7 @@
-// Builds lab-cards.json from the photos in img/lab-final/
+// Builds lab-cards.json from the photos in img/lab-final/ and img/cranial-nerves/
+// Each folder is its own button on the site ("Lab Quiz Final", "Cranial Nerves").
 //
-//   1. Put a photo (with your arrow drawn on it) in img/lab-final/
+//   1. Put a photo (with your arrow drawn on it) in img/lab-final/ or img/cranial-nerves/
 //   2. Name it after the term:  pons.jpg, medulla-oblongata.jpg, superior-rectus.png
 //      Same term on another model? Add a number:  pons-2.jpg, pons-3.jpg
 //   3. Run:  node lab.js
@@ -13,9 +14,12 @@ const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
 
-const DIR = "img/lab-final";
+// folder -> button name on the site
+const DECKS = [
+  { dir: "img/lab-final", quiz: "Lab Quiz Final", notes: true },
+  { dir: "img/cranial-nerves", quiz: "Cranial Nerves", notes: false },
+];
 const OUT = "lab-cards.json";
-const QUIZ = "Lab Quiz Final";
 const MAX_PX = 1400; // longest side after shrinking
 const MAX_BYTES = 600 * 1024; // only shrink photos bigger than this
 
@@ -73,34 +77,35 @@ const NOTES = {
 const isMac = process.platform === "darwin";
 const sips = (...args) => execFileSync("sips", args, { stdio: "ignore" });
 
-if (!fs.existsSync(DIR)) fs.mkdirSync(DIR, { recursive: true });
-
 // 1. Convert HEIC and shrink big photos (Mac only, uses the built-in `sips` tool)
 let converted = 0,
   shrunk = 0;
 const skipped = [];
-for (const f of fs.readdirSync(DIR)) {
-  const full = path.join(DIR, f);
-  if (/\.(heic|heif)$/i.test(f)) {
-    if (!isMac) {
-      skipped.push(f);
-      continue;
+for (const { dir } of DECKS) {
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+  for (const f of fs.readdirSync(dir)) {
+    const full = path.join(dir, f);
+    if (/\.(heic|heif)$/i.test(f)) {
+      if (!isMac) {
+        skipped.push(f);
+        continue;
+      }
+      const jpg = full.replace(/\.(heic|heif)$/i, ".jpg");
+      sips("-s", "format", "jpeg", full, "--out", jpg);
+      fs.unlinkSync(full);
+      converted++;
     }
-    const jpg = full.replace(/\.(heic|heif)$/i, ".jpg");
-    sips("-s", "format", "jpeg", full, "--out", jpg);
-    fs.unlinkSync(full);
-    converted++;
   }
-}
-for (const f of fs.readdirSync(DIR)) {
-  const full = path.join(DIR, f);
-  if (
-    isMac &&
-    /\.(jpe?g|png)$/i.test(f) &&
-    fs.statSync(full).size > MAX_BYTES
-  ) {
-    sips("-Z", String(MAX_PX), full);
-    shrunk++;
+  for (const f of fs.readdirSync(dir)) {
+    const full = path.join(dir, f);
+    if (
+      isMac &&
+      /\.(jpe?g|png)$/i.test(f) &&
+      fs.statSync(full).size > MAX_BYTES
+    ) {
+      sips("-Z", String(MAX_PX), full);
+      shrunk++;
+    }
   }
 }
 
@@ -110,28 +115,33 @@ try {
   for (const c of JSON.parse(fs.readFileSync(OUT, "utf8"))) old[c.img] = c;
 } catch (e) {}
 
-const files = fs
-  .readdirSync(DIR)
-  .filter((f) => /\.(jpe?g|png|webp|gif)$/i.test(f))
-  .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
-
-const cards = files.map((f) => {
-  const img = `${DIR}/${f}`;
-  if (old[img])
-    return {
-      ...old[img],
-      def: (old[img].def || "").replace(/^Model #[0-9-]+\n?/, ""),
-      quiz: QUIZ,
-      img,
-    };
-  let term = f
-    .replace(/\.[^.]+$/, "") // drop extension
-    .replace(/[-_ ]+\d+$/, "") // pons-2 -> pons
-    .replace(/[-_]+/g, " ")
-    .trim();
-  term = term.charAt(0).toUpperCase() + term.slice(1);
-  return { term, def: NOTES[term.toLowerCase()] || "", quiz: QUIZ, img };
-});
+const cards = [];
+for (const { dir, quiz, notes } of DECKS) {
+  const files = fs
+    .readdirSync(dir)
+    .filter((f) => /\.(jpe?g|png|webp|gif)$/i.test(f))
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+  for (const f of files) {
+    const img = `${dir}/${f}`;
+    if (old[img]) {
+      cards.push({
+        ...old[img],
+        def: (old[img].def || "").replace(/^Model #[0-9-]+\n?/, ""),
+        quiz,
+        img,
+      });
+      continue;
+    }
+    let term = f
+      .replace(/\.[^.]+$/, "") // drop extension
+      .replace(/[-_ ]+\d+$/, "") // pons-2 -> pons
+      .replace(/[-_]+/g, " ")
+      .trim();
+    term = term.charAt(0).toUpperCase() + term.slice(1);
+    const def = notes ? NOTES[term.toLowerCase()] || "" : "";
+    cards.push({ term, def, quiz, img });
+  }
+}
 
 fs.writeFileSync(OUT, JSON.stringify(cards, null, 2) + "\n");
 

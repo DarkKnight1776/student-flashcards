@@ -680,7 +680,7 @@
       let loadError = false;
       let menuOpen = false;
 
-      const LAB_QUIZ = "Lab Quiz Final";
+      const ALWAYS_SHOW = ["Lab Quiz Final", "Cranial Nerves"];
       const THEME_KEY = "ap1-theme";
       const QUIZ_KEY = "ap1-selected-quizzes";
       const QUIZ_LABELS = {
@@ -796,7 +796,7 @@
           if (!seen.includes(q)) seen.push(q);
         }
         // Always show the lab button, even before any picture cards exist
-        if (!seen.includes(LAB_QUIZ)) seen.push(LAB_QUIZ);
+        for (const q of ALWAYS_SHOW) if (!seen.includes(q)) seen.push(q);
         return seen;
       }
 
