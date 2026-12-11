@@ -18,6 +18,12 @@
     "img": "img/lab-final/Anterior-median-fissure.jpg"
   },
   {
+    "term": "Central canal",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Central-canal.jpg"
+  },
+  {
     "term": "Central sulcus",
     "def": "Model #5\nDivides frontal vs parietal",
     "quiz": "Lab Quiz Final",
@@ -142,6 +148,12 @@
     "def": "Model #36-38",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Posterior-horn.jpg"
+  },
+  {
+    "term": "Posterior median sulcus",
+    "def": "Model #23",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Posterior-median-sulcus.jpg"
   },
   {
     "term": "Pupil",
