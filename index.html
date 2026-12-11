@@ -546,18 +546,33 @@
         .quiz-btn {
           flex: 1 1 140px;
         }
+        #app.wide {
+          padding: 16px 6px 40px;
+        }
         .card.pic-card {
           min-height: 0;
-          height: min(560px, 72vh);
+          height: min(620px, 78vh);
         }
         .face.pic-face {
-          padding: 34px 10px 10px;
+          padding: 32px 4px 4px;
+        }
+        .pic img,
+        .pic.fill img {
+          max-height: calc(min(620px, 78vh) - 40px);
         }
       }
 
       /* ---------- Picture cards ---------- */
+      /* Picture cards get a wider page and a taller card */
+      #app.wide {
+        max-width: 1170px;
+        padding-top: 22px;
+      }
+      #app.wide .header {
+        margin-bottom: 16px;
+      }
       .card.pic-card {
-        min-height: 572px; /* 40% taller than text cards */
+        min-height: calc(min(675px, 100vh - 150px) + 56px);
       }
       .face.pic-face {
         padding: 40px 16px 16px;
@@ -571,10 +586,22 @@
       .pic img {
         display: block;
         max-width: 100%;
-        max-height: min(500px, 70vh);
+        max-height: min(675px, 100vh - 150px);
         width: auto;
         height: auto;
         border-radius: 12px;
+      }
+      /* Photos with the arrow drawn in: scale up to fill the card, even small photos */
+      .pic.fill {
+        display: block;
+        width: 100%;
+      }
+      .pic.fill img {
+        width: 100%;
+        height: min(675px, 100vh - 150px);
+        max-height: none;
+        object-fit: contain;
+        border-radius: 0;
       }
       .pin {
         position: absolute;
@@ -719,7 +746,7 @@
           pin = `<span class="pin ${dir}" style="left:${x}%;top:${y}%">${ARROW}</span>`;
         }
         return `<span class="face-label">What is this?${tag}</span>
-                <div class="pic"><img src="${esc(card.img)}" alt="Diagram with one structure marked" draggable="false" />${pin}</div>`;
+                <div class="pic ${pin ? "" : "fill"}"><img src="${esc(card.img)}" alt="Diagram with one structure marked" draggable="false" />${pin}</div>`;
       }
 
       function backFace(card) {
@@ -1013,6 +1040,10 @@
         const quizList = getQuizList();
         const wc = wordCounts();
 
+        {
+          const cur = cards.length ? cards[index] : null;
+          app.classList.toggle("wide", !!(cur && cur.img));
+        }
         app.innerHTML = `
     <div class="header">
       <h1 class="title">Dr. Maharrey's A&amp;P1 Flash Cards</h1>

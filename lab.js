@@ -19,65 +19,34 @@ const QUIZ = "Lab Quiz Final";
 const MAX_PX = 1400; // longest side after shrinking
 const MAX_BYTES = 600 * 1024; // only shrink photos bigger than this
 
-// Back-of-card notes from the lab sheets (model # and the functions to know)
+// Back-of-card notes from the lab sheets (the functions to know)
 const NOTES = {
-  "corpus callosum": "Model #10\nAllows communication between hemispheres",
-  "frontal lobe": "Model #1",
-  "parietal lobe": "Model #2",
-  "occipital lobe": "Model #3",
-  "temporal lobe": "Model #4",
-  "central sulcus": "Model #5\nDivides frontal vs parietal",
-  "precentral gyrus": "Model #6\nPrimary motor area",
-  "postcentral gyrus": "Model #7\nPrimary sensory area",
+  "corpus callosum": "Allows communication between hemispheres",
+  "central sulcus": "Divides frontal vs parietal",
+  "precentral gyrus": "Primary motor area",
+  "postcentral gyrus": "Primary sensory area",
   "superior temporal gyrus": "Primary auditory area",
   "transverse cerebral fissure": "Gaps cerebrum vs cerebellum",
-  "olfactory bulb": "Model #8\nSense of smell",
-  "olfactory bulbs": "Model #8\nSense of smell",
-  thalamus: "Model #19\nIntegrating and relay station for sensory impulses",
+  "olfactory bulb": "Sense of smell",
+  "olfactory bulbs": "Sense of smell",
+  thalamus: "Integrating and relay station for sensory impulses",
   hypothalamus:
-    "Model #21\nProduces hormones that control pituitary; housekeeping: thermoregulation, hunger, thirst",
-  "pineal gland": "Model #23\nProduces melatonin",
-  "mammillary bodies": "Model #24",
-  "mammillary body": "Model #24",
-  "pituitary gland": "Model #25\nProduces hormones",
+    "Produces hormones that control pituitary; housekeeping: thermoregulation, hunger, thirst",
+  "pineal gland": "Produces melatonin",
+  "pituitary gland": "Produces hormones",
   "corpora quadrigemina":
-    "Model #31\nSuperior: visual reflexes. Inferior: auditory reflexes",
-  "superior colliculus": "Model #31\nVisual reflexes",
-  "superior colliculi": "Model #31\nVisual reflexes",
-  "inferior colliculus": "Model #31\nAuditory reflexes",
-  "inferior colliculi": "Model #31\nAuditory reflexes",
-  cerebellum: "Model #35\nCoordinates movement",
-  pons: "Model #36",
+    "Superior: visual reflexes. Inferior: auditory reflexes",
+  "superior colliculus": "Visual reflexes",
+  "superior colliculi": "Visual reflexes",
+  "inferior colliculus": "Auditory reflexes",
+  "inferior colliculi": "Auditory reflexes",
+  cerebellum: "Coordinates movement",
   "medulla oblongata":
-    "Model #37\nAdjusts heart rate, blood vessel diameter, breathing rate",
-  "posterior funiculus": "Model #30-33",
-  "anterior funiculus": "Model #30-33",
-  "lateral funiculus": "Model #30-33",
-  "posterior horn": "Model #36-38",
-  "anterior horn": "Model #36-38",
-  "lateral horn": "Model #36-38",
-  "anterior median fissure": "Model #25",
-  "posterior median sulcus": "Model #23",
-  "posterior root ganglion": "Model #19",
-  "dorsal root ganglion": "Model #19",
-  "posterior root": "Model #18",
-  "dorsal root": "Model #18",
-  "anterior root": "Model #17",
-  "ventral root": "Model #17",
-  "medullary cone": "Model #12",
-  "cauda equina": "Model #13",
-  "cervical spinal nerves": "Model #8\nC1-C8",
-  "thoracic spinal nerves": "Model #9\nT1-T12",
-  "lumbar spinal nerves": "Model #10\nL1-L5",
-  "sacral spinal nerves": "Model #11\nS1-S5",
-  "axillary nerve": "Model #20",
-  "musculocutaneous nerve": "Model #21",
-  "radial nerve": "Model #22",
-  "median nerve": "Model #23",
-  "ulnar nerve": "Model #24",
-  "femoral nerve": "Model #34",
-  "sciatic nerve": "Model #35",
-  "obturator nerve": "Model #36",
+    "Adjusts heart rate, blood vessel diameter, breathing rate",
+  "cervical spinal nerves": "C1-C8",
+  "thoracic spinal nerves": "T1-T12",
+  "lumbar spinal nerves": "L1-L5",
+  "sacral spinal nerves": "S1-S5",
   pupil: "Hole",
   iris: "Color",
   sclera: "Outer protective layer",
@@ -148,7 +117,13 @@ const files = fs
 
 const cards = files.map((f) => {
   const img = `${DIR}/${f}`;
-  if (old[img]) return { ...old[img], quiz: QUIZ, img };
+  if (old[img])
+    return {
+      ...old[img],
+      def: (old[img].def || "").replace(/^Model #[0-9-]+\n?/, ""),
+      quiz: QUIZ,
+      img,
+    };
   let term = f
     .replace(/\.[^.]+$/, "") // drop extension
     .replace(/[-_ ]+\d+$/, "") // pons-2 -> pons

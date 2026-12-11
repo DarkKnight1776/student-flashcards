@@ -1,19 +1,19 @@
 [
   {
     "term": "Anterior funiculus",
-    "def": "Model #30-33",
+    "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Anterior-funiculus.jpg"
   },
   {
     "term": "Anterior horn",
-    "def": "Model #36-38",
+    "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Anterior-horn.jpg"
   },
   {
     "term": "Anterior median fissure",
-    "def": "Model #25",
+    "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Anterior-median-fissure.jpg"
   },
@@ -25,19 +25,19 @@
   },
   {
     "term": "Central sulcus",
-    "def": "Model #5\nDivides frontal vs parietal",
+    "def": "Divides frontal vs parietal",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Central-sulcus.jpg"
   },
   {
     "term": "Cerebellum",
-    "def": "Model #35\nCoordinates movement",
+    "def": "Coordinates movement",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Cerebellum.jpg"
   },
   {
     "term": "Corpus callosum",
-    "def": "Model #10\nAllows communication between hemispheres",
+    "def": "Allows communication between hemispheres",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Corpus-callosum.jpg"
   },
@@ -49,7 +49,7 @@
   },
   {
     "term": "Hypothalamus",
-    "def": "Model #21\nProduces hormones that control pituitary; housekeeping: thermoregulation, hunger, thirst",
+    "def": "Produces hormones that control pituitary; housekeeping: thermoregulation, hunger, thirst",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Hypothalamus.jpg"
   },
@@ -73,13 +73,13 @@
   },
   {
     "term": "Lateral funiculus",
-    "def": "Model #30-33",
+    "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Lateral-funiculus.jpg"
   },
   {
     "term": "Lateral horn",
-    "def": "Model #36-38",
+    "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Lateral-horn.jpg"
   },
@@ -121,37 +121,37 @@
   },
   {
     "term": "Medulla oblongata",
-    "def": "Model #37\nAdjusts heart rate, blood vessel diameter, breathing rate",
+    "def": "Adjusts heart rate, blood vessel diameter, breathing rate",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Medulla-oblongata.jpg"
   },
   {
     "term": "Pituitary gland",
-    "def": "Model #25\nProduces hormones",
+    "def": "Produces hormones",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Pituitary-gland.jpg"
   },
   {
     "term": "Pons",
-    "def": "Model #36",
+    "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Pons.jpg"
   },
   {
     "term": "Posterior funiculus",
-    "def": "Model #30-33",
+    "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Posterior-funiculus.jpg"
   },
   {
     "term": "Posterior horn",
-    "def": "Model #36-38",
+    "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Posterior-horn.jpg"
   },
   {
     "term": "Posterior median sulcus",
-    "def": "Model #23",
+    "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Posterior-median-sulcus.jpg"
   },
@@ -175,7 +175,7 @@
   },
   {
     "term": "Thalamus",
-    "def": "Model #19\nIntegrating and relay station for sensory impulses",
+    "def": "Integrating and relay station for sensory impulses",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Thalamus.jpg"
   }
