@@ -120,6 +120,12 @@
     "img": "img/lab-final/External-auditory-meatus.jpg"
   },
   {
+    "term": "Frontal lobe",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Frontal-lobe.jpg"
+  },
+  {
     "term": "Gray commisure",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -222,10 +228,22 @@
     "img": "img/lab-final/Medulla-oblongata.jpg"
   },
   {
+    "term": "Occipital lobe",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Occipital-lobe.jpg"
+  },
+  {
     "term": "Optic disc",
     "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Optic-disc.jpg"
+  },
+  {
+    "term": "Parietal lobe",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Parietal-lobe.jpg"
   },
   {
     "term": "Pharyngotympanic tube(eustacian)",
@@ -246,6 +264,12 @@
     "img": "img/lab-final/Pons.jpg"
   },
   {
+    "term": "Postcentral gyrus",
+    "def": "Primary sensory area",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Postcentral-gyrus.jpg"
+  },
+  {
     "term": "Posterior funiculus",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -262,6 +286,12 @@
     "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Posterior-median-sulcus.jpg"
+  },
+  {
+    "term": "Precentral gyrus",
+    "def": "Primary motor area",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Precentral-gyrus.jpg"
   },
   {
     "term": "Pupil",
@@ -294,6 +324,12 @@
     "img": "img/lab-final/Spinal-cord.jpg"
   },
   {
+    "term": "Spinal nerve",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Spinal-nerve.jpg"
+  },
+  {
     "term": "Superior oblique muscle",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -304,6 +340,12 @@
     "def": "Top muscle",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Superior-rectus.jpg"
+  },
+  {
+    "term": "Superior temporal gyrus",
+    "def": "Primary auditory area",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Superior-temporal-gyrus.jpg"
   },
   {
     "term": "Thalamus",
