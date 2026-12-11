@@ -30,6 +30,12 @@
     "img": "img/lab-final/Arbor-vitae.jpg"
   },
   {
+    "term": "Cauda equina",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Cauda-equina.jpg"
+  },
+  {
     "term": "Central canal",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -100,12 +106,6 @@
     "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Dorsal-root.jpg"
-  },
-  {
-    "term": "External auditory meatus copy",
-    "def": "",
-    "quiz": "Lab Quiz Final",
-    "img": "img/lab-final/External-auditory-meatus copy.jpg"
   },
   {
     "term": "External auditory meatus",
