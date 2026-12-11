@@ -42,6 +42,18 @@
     "img": "img/lab-final/Cerebellum.jpg"
   },
   {
+    "term": "Cerebrum left hemisphere",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Cerebrum-left-hemisphere.jpg"
+  },
+  {
+    "term": "Cerebrum right hemisphere",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Cerebrum-right-hemisphere.jpg"
+  },
+  {
     "term": "Choriod",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -262,5 +274,11 @@
     "def": "Integrating and relay station for sensory impulses",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Thalamus.jpg"
+  },
+  {
+    "term": "Transverse cerebral fissure",
+    "def": "Gaps cerebrum vs cerebellum",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Transverse-cerebral-fissure.jpg"
   }
 ]
