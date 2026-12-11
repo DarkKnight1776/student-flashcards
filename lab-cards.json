@@ -36,6 +36,24 @@
     "img": "img/lab-final/Cerebellum.jpg"
   },
   {
+    "term": "Choriod",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Choriod.jpg"
+  },
+  {
+    "term": "Ciliary body",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Ciliary-body.jpg"
+  },
+  {
+    "term": "Cornea",
+    "def": "Clear (where contacts sit)",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Cornea.jpg"
+  },
+  {
     "term": "Corpus callosum",
     "def": "Allows communication between hemispheres",
     "quiz": "Lab Quiz Final",
@@ -64,6 +82,12 @@
     "def": "Color",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Iris.jpg"
+  },
+  {
+    "term": "Lacrimal caruncle",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Lacrimal-caruncle.jpg"
   },
   {
     "term": "Lacrimal gland",
@@ -136,6 +160,12 @@
     "def": "Adjusts heart rate, blood vessel diameter, breathing rate",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Medulla-oblongata.jpg"
+  },
+  {
+    "term": "Optic disc",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Optic-disc.jpg"
   },
   {
     "term": "Pituitary gland",
