@@ -66,6 +66,12 @@
     "img": "img/lab-final/Cerebrum-right-hemisphere.jpg"
   },
   {
+    "term": "Cervical spinal nerves(c1 8)",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Cervical-spinal-nerves(c1-8).jpg"
+  },
+  {
     "term": "Choriod",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -298,6 +304,12 @@
     "def": "Integrating and relay station for sensory impulses",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Thalamus.jpg"
+  },
+  {
+    "term": "Thoracic spinal nerves(T1",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Thoracic-spinal-nerves(T1-12.jpg"
   },
   {
     "term": "Transverse cerebral fissure",
