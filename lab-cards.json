@@ -370,5 +370,77 @@
     "def": "Gaps cerebrum vs cerebellum",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Transverse-cerebral-fissure.jpg"
+  },
+  {
+    "term": "Abducens VI",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Abducens-VI.jpg"
+  },
+  {
+    "term": "Accessory XI",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Accessory-XI.jpg"
+  },
+  {
+    "term": "Facial VII",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Facial-VII.jpg"
+  },
+  {
+    "term": "Glossopharyngeal IX",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Glossopharyngeal-IX.jpg"
+  },
+  {
+    "term": "Hypoglossal XII",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Hypoglossal-XII.jpg"
+  },
+  {
+    "term": "Oculomotor III",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Oculomotor-III.jpg"
+  },
+  {
+    "term": "Olfactory I",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Olfactory-I.jpg"
+  },
+  {
+    "term": "Optic II",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Optic-II.jpg"
+  },
+  {
+    "term": "Trigeminal V",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Trigeminal-V.jpg"
+  },
+  {
+    "term": "Trochlear IV",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Trochlear-IV.jpg"
+  },
+  {
+    "term": "Vagus X",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Vagus-X.jpg"
+  },
+  {
+    "term": "Vestibulocochlear VIII",
+    "def": "",
+    "quiz": "Cranial Nerves",
+    "img": "img/cranial-nerves/Vestibulocochlear-VIII.jpg"
   }
 ]
