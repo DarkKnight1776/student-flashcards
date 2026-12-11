@@ -72,6 +72,12 @@
     "img": "img/lab-final/Lacrimal-gland.jpg"
   },
   {
+    "term": "Lateral commisure",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Lateral-commisure.jpg"
+  },
+  {
     "term": "Lateral funiculus",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -112,6 +118,12 @@
     "def": "Middle ear",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Malleus.jpg"
+  },
+  {
+    "term": "Medial commisure",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Medial-commisure.jpg"
   },
   {
     "term": "Medial rectus muscle",
