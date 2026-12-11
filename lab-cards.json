@@ -18,6 +18,12 @@
     "img": "img/lab-final/Anterior-median-fissure.jpg"
   },
   {
+    "term": "Arbor vitae",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Arbor-vitae.jpg"
+  },
+  {
     "term": "Central canal",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -48,6 +54,12 @@
     "img": "img/lab-final/Ciliary-body.jpg"
   },
   {
+    "term": "Conjunctiva",
+    "def": "Pink membrane on inside of eyelid",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Conjunctiva.jpg"
+  },
+  {
     "term": "Cornea",
     "def": "Clear (where contacts sit)",
     "quiz": "Lab Quiz Final",
@@ -58,6 +70,12 @@
     "def": "Allows communication between hemispheres",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Corpus-callosum.jpg"
+  },
+  {
+    "term": "External auditory meatus copy",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/External-auditory-meatus copy.jpg"
   },
   {
     "term": "External auditory meatus",
@@ -168,6 +186,12 @@
     "img": "img/lab-final/Optic-disc.jpg"
   },
   {
+    "term": "Pharyngotympanic tube(eustacian)",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Pharyngotympanic-tube(eustacian).jpg"
+  },
+  {
     "term": "Pituitary gland",
     "def": "Produces hormones",
     "quiz": "Lab Quiz Final",
@@ -220,6 +244,12 @@
     "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Superior-oblique-muscle.jpg"
+  },
+  {
+    "term": "Superior rectus",
+    "def": "Top muscle",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Superior-rectus.jpg"
   },
   {
     "term": "Thalamus",
