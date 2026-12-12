@@ -516,6 +516,12 @@
     "img": "img/lab-final/Ulnar-nerve.jpg"
   },
   {
+    "term": "Vestibularcochlear nerve",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Vestibularcochlear-nerve.jpg"
+  },
+  {
     "term": "Abducens VI",
     "def": "CN VI · Motor\nLateral rectus: moves the eye outward",
     "quiz": "Cranial Nerves",
