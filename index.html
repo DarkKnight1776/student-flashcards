@@ -546,20 +546,6 @@
         .quiz-btn {
           flex: 1 1 140px;
         }
-        #app.wide {
-          padding: 16px 6px 40px;
-        }
-        .card.pic-card {
-          min-height: 0;
-          height: min(620px, 78vh);
-        }
-        .face.pic-face {
-          padding: 32px 4px 4px;
-        }
-        .pic img,
-        .pic.fill img {
-          max-height: calc(min(620px, 78vh) - 40px);
-        }
       }
 
       /* ---------- Picture cards ---------- */
@@ -571,11 +557,47 @@
       #app.wide .header {
         margin-bottom: 16px;
       }
+      /* Picture height: fills the window, leaving room for the header and the button bar */
+      #app.wide {
+        --pic-h: calc(100vh - 200px);
+      }
       .card.pic-card {
-        min-height: calc(min(540px, 100vh - 150px) + 56px);
+        min-height: calc(var(--pic-h) + 112px);
       }
       .face.pic-face {
-        padding: 40px 16px 16px;
+        padding: 40px 16px 72px;
+      }
+      .flip-outer {
+        position: relative;
+      }
+      /* Prev / Flip / Next / I know it, sitting on the card under the photo */
+      .pic-controls {
+        position: absolute;
+        left: 50%;
+        bottom: 12px;
+        transform: translateX(-50%) translateZ(1px);
+        z-index: 10;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        padding: 6px;
+        border-radius: 999px;
+        background: rgba(28, 28, 30, 0.72);
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+      }
+      .pic-controls .ctrl-btn {
+        box-shadow: none;
+        padding: 9px 16px;
+      }
+      .pic-controls .ctrl-btn:not(.primary) {
+        background: rgba(255, 255, 255, 0.14);
+        border-color: transparent;
+        color: #fff;
+      }
+      .pic-controls .ctrl-btn.primary {
+        padding: 9px 28px;
       }
       .pic {
         position: relative;
@@ -586,7 +608,7 @@
       .pic img {
         display: block;
         max-width: 100%;
-        max-height: min(540px, 100vh - 150px);
+        max-height: var(--pic-h);
         width: auto;
         height: auto;
         border-radius: 12px;
@@ -598,7 +620,7 @@
       }
       .pic.fill img {
         width: 100%;
-        height: min(540px, 100vh - 150px);
+        height: var(--pic-h);
         max-height: none;
         object-fit: contain;
         border-radius: 0;
@@ -607,6 +629,27 @@
         position: absolute;
         width: 0;
         height: 0;
+      }
+      @media (max-width: 700px) {
+        #app.wide {
+          padding: 16px 6px 40px;
+          --pic-h: calc(100svh - 210px);
+        }
+        .card.pic-card {
+          min-height: calc(var(--pic-h) + 104px);
+        }
+        .face.pic-face {
+          padding: 32px 4px 72px;
+        }
+        .pic-controls {
+          gap: 6px;
+        }
+        .pic-controls .ctrl-btn {
+          padding: 9px 14px;
+        }
+        .pic-controls .ctrl-btn.primary {
+          padding: 9px 22px;
+        }
       }
       .pin svg {
         position: absolute;
@@ -1077,8 +1120,21 @@
                 ${backFace(card)}
               </div>
             </div>
+            ${
+              card.img
+                ? `<div class="pic-controls">
+              <button id="prevBtn" class="ctrl-btn arrow-btn" title="Previous">&#8592;</button>
+              <button id="flipBtn" class="ctrl-btn primary">Flip</button>
+              <button id="nextBtn" class="ctrl-btn arrow-btn" title="Next">&#8594;</button>
+              <button id="knowBtn" class="ctrl-btn know-btn" title="I know this one: stop showing it">&#10003;</button>
+            </div>`
+                : ""
+            }
           </div>
-
+          ${
+            card.img
+              ? ""
+              : `
           <div class="controls">
             <button id="prevBtn" class="ctrl-btn arrow-btn" title="Previous">&#8592;</button>
             <button id="flipBtn" class="ctrl-btn primary">Flip</button>
@@ -1089,7 +1145,8 @@
             <button id="knowBtn" class="ctrl-btn know-btn" title="Uncheck this word so it stops showing up">&#10003; I know this one</button>
           </div>
 
-          <p class="hint">Use arrow keys to navigate, space to flip</p>
+          <p class="hint">Use arrow keys to navigate, space to flip</p>`
+          }
         `
             : `
           <div class="empty-state">${
