@@ -30,6 +30,18 @@
     "img": "img/lab-final/Arbor-vitae.jpg"
   },
   {
+    "term": "Auricle",
+    "def": "External ear",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Auricle.jpg"
+  },
+  {
+    "term": "Axillary nerve",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Axillary-nerve.jpg"
+  },
+  {
     "term": "Cauda equina",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -66,6 +78,12 @@
     "img": "img/lab-final/Cerebrum-right-hemisphere.jpg"
   },
   {
+    "term": "Cervical plexus",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Cervical-plexus.jpg"
+  },
+  {
     "term": "Cervical spinal nerves(c1 8)",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -84,6 +102,12 @@
     "img": "img/lab-final/Ciliary-body.jpg"
   },
   {
+    "term": "Cochlea",
+    "def": "Inner ear",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Cochlea.jpg"
+  },
+  {
     "term": "Conjunctiva",
     "def": "Pink membrane on inside of eyelid",
     "quiz": "Lab Quiz Final",
@@ -94,6 +118,12 @@
     "def": "Clear (where contacts sit)",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Cornea.jpg"
+  },
+  {
+    "term": "Corpora quadrigemina",
+    "def": "Superior: visual reflexes. Inferior: auditory reflexes",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Corpora-quadrigemina.jpg"
   },
   {
     "term": "Corpus callosum",
@@ -120,6 +150,12 @@
     "img": "img/lab-final/External-auditory-meatus.jpg"
   },
   {
+    "term": "Femoral nerve",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Femoral-nerve.jpg"
+  },
+  {
     "term": "Frontal lobe",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -136,6 +172,18 @@
     "def": "Produces hormones that control pituitary; housekeeping: thermoregulation, hunger, thirst",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Hypothalamus.jpg"
+  },
+  {
+    "term": "Incus",
+    "def": "Middle ear",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Incus.png"
+  },
+  {
+    "term": "Inferior (auditory reflexes) colliculi",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Inferior-(auditory reflexes)-colliculi.jpg"
   },
   {
     "term": "Inferior rectus",
@@ -210,6 +258,12 @@
     "img": "img/lab-final/Malleus.jpg"
   },
   {
+    "term": "Mamilarry body",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Mamilarry-body.jpg"
+  },
+  {
     "term": "Medial commisure",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -222,16 +276,52 @@
     "img": "img/lab-final/Medial-rectus-muscle.jpg"
   },
   {
+    "term": "Median nerve",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Median-nerve.jpg"
+  },
+  {
     "term": "Medulla oblongata",
     "def": "Adjusts heart rate, blood vessel diameter, breathing rate",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Medulla-oblongata.jpg"
   },
   {
+    "term": "Medullary cone",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Medullary-cone.jpg"
+  },
+  {
+    "term": "Musculocutaneous nerve",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Musculocutaneous-nerve.jpg"
+  },
+  {
+    "term": "Obturator nerve",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Obturator-nerve.jpg"
+  },
+  {
     "term": "Occipital lobe",
     "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Occipital-lobe.jpg"
+  },
+  {
+    "term": "Olfactory bulb",
+    "def": "Sense of smell",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Olfactory-bulb.jpg"
+  },
+  {
+    "term": "Optic chiasm",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Optic-chiasm.jpg"
   },
   {
     "term": "Optic disc",
@@ -256,6 +346,12 @@
     "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Pharyngotympanic-tube(eustacian).jpg"
+  },
+  {
+    "term": "Pineal gland",
+    "def": "Produces melatonin",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Pineal-gland.jpg"
   },
   {
     "term": "Pituitary gland",
@@ -306,6 +402,12 @@
     "img": "img/lab-final/Pupil.jpg"
   },
   {
+    "term": "Radial nerve",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Radial-nerve.jpg"
+  },
+  {
     "term": "Retina",
     "def": "",
     "quiz": "Lab Quiz Final",
@@ -318,10 +420,22 @@
     "img": "img/lab-final/Sacral-spinal-nerves.jpg"
   },
   {
+    "term": "Sciatic nerve",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Sciatic-nerve.jpg"
+  },
+  {
     "term": "Sclera",
     "def": "Outer protective layer",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Sclera.jpg"
+  },
+  {
+    "term": "Semicircular canals",
+    "def": "Inner ear",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Semicircular-canals.jpg"
   },
   {
     "term": "Spinal cord",
@@ -334,6 +448,12 @@
     "def": "",
     "quiz": "Lab Quiz Final",
     "img": "img/lab-final/Spinal-nerve.jpg"
+  },
+  {
+    "term": "Superior (Visual reflexes) colliculi",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Superior-(Visual reflexes)-colliculi.jpg"
   },
   {
     "term": "Superior oblique muscle",
@@ -354,6 +474,12 @@
     "img": "img/lab-final/Superior-temporal-gyrus.jpg"
   },
   {
+    "term": "Temporal lobe",
+    "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Temporal-lobe.jpg"
+  },
+  {
     "term": "Thalamus",
     "def": "Integrating and relay station for sensory impulses",
     "quiz": "Lab Quiz Final",
@@ -372,74 +498,86 @@
     "img": "img/lab-final/Transverse-cerebral-fissure.jpg"
   },
   {
-    "term": "Abducens VI",
+    "term": "Tympanic membrane",
+    "def": "External ear; ear drum",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Tympanic-membrane.jpg"
+  },
+  {
+    "term": "Ulnar nerve",
     "def": "",
+    "quiz": "Lab Quiz Final",
+    "img": "img/lab-final/Ulnar-nerve.jpg"
+  },
+  {
+    "term": "Abducens VI",
+    "def": "CN VI · Motor\nLateral rectus: moves the eye outward",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Abducens-VI.jpg"
   },
   {
     "term": "Accessory XI",
-    "def": "",
+    "def": "CN XI · Motor\nTrapezius and sternocleidomastoid: shrug shoulders, turn head",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Accessory-XI.jpg"
   },
   {
     "term": "Facial VII",
-    "def": "",
+    "def": "CN VII · Both\nFacial expression; taste (front 2/3 of tongue); tears and saliva",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Facial-VII.jpg"
   },
   {
     "term": "Glossopharyngeal IX",
-    "def": "",
+    "def": "CN IX · Both\nTaste (back 1/3 of tongue); swallowing; saliva (parotid gland)",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Glossopharyngeal-IX.jpg"
   },
   {
     "term": "Hypoglossal XII",
-    "def": "",
+    "def": "CN XII · Motor\nTongue movement",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Hypoglossal-XII.jpg"
   },
   {
     "term": "Oculomotor III",
-    "def": "",
+    "def": "CN III · Motor\nMoves the eye (superior, inferior and medial rectus, inferior oblique), raises the eyelid, constricts the pupil, focuses the lens",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Oculomotor-III.jpg"
   },
   {
     "term": "Olfactory I",
-    "def": "",
+    "def": "CN I · Sensory\nSmell",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Olfactory-I.jpg"
   },
   {
     "term": "Optic II",
-    "def": "",
+    "def": "CN II · Sensory\nVision",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Optic-II.jpg"
   },
   {
     "term": "Trigeminal V",
-    "def": "",
+    "def": "CN V · Both\nSensation of the face; chewing muscles",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Trigeminal-V.jpg"
   },
   {
     "term": "Trochlear IV",
-    "def": "",
+    "def": "CN IV · Motor\nSuperior oblique: moves the eye down and out",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Trochlear-IV.jpg"
   },
   {
     "term": "Vagus X",
-    "def": "",
+    "def": "CN X · Both\nParasympathetic to the heart, lungs and digestive organs; swallowing and speech",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Vagus-X.jpg"
   },
   {
     "term": "Vestibulocochlear VIII",
-    "def": "",
+    "def": "CN VIII · Sensory\nHearing and balance",
     "quiz": "Cranial Nerves",
     "img": "img/cranial-nerves/Vestibulocochlear-VIII.jpg"
   }

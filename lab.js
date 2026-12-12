@@ -16,8 +16,8 @@ const { execFileSync } = require("child_process");
 
 // folder -> button name on the site
 const DECKS = [
-  { dir: "img/lab-final", quiz: "Lab Quiz Final", notes: true },
-  { dir: "img/cranial-nerves", quiz: "Cranial Nerves", notes: false },
+  { dir: "img/lab-final", quiz: "Lab Quiz Final", notes: "lab" },
+  { dir: "img/cranial-nerves", quiz: "Cranial Nerves", notes: "cranial" },
 ];
 const OUT = "lab-cards.json";
 const MAX_PX = 1400; // longest side after shrinking
@@ -74,6 +74,74 @@ const NOTES = {
   "vestibulocochlear nerve": "Inner ear",
 };
 
+// Cranial nerves: number, type, and what it does.
+// Matches file names like vagus.jpg, vagus-nerve.jpg, cn-x.jpg or cn-x-vagus.jpg
+const CRANIAL = [
+  ["olfactory", "CN I · Sensory\nSmell"],
+  ["optic", "CN II · Sensory\nVision"],
+  [
+    "oculomotor",
+    "CN III · Motor\nMoves the eye (superior, inferior and medial rectus, inferior oblique), raises the eyelid, constricts the pupil, focuses the lens",
+  ],
+  ["trochlear", "CN IV · Motor\nSuperior oblique: moves the eye down and out"],
+  ["trigeminal", "CN V · Both\nSensation of the face; chewing muscles"],
+  ["abducens", "CN VI · Motor\nLateral rectus: moves the eye outward"],
+  [
+    "facial",
+    "CN VII · Both\nFacial expression; taste (front 2/3 of tongue); tears and saliva",
+  ],
+  ["vestibulocochlear", "CN VIII · Sensory\nHearing and balance"],
+  [
+    "glossopharyngeal",
+    "CN IX · Both\nTaste (back 1/3 of tongue); swallowing; saliva (parotid gland)",
+  ],
+  [
+    "vagus",
+    "CN X · Both\nParasympathetic to the heart, lungs and digestive organs; swallowing and speech",
+  ],
+  [
+    "accessory",
+    "CN XI · Motor\nTrapezius and sternocleidomastoid: shrug shoulders, turn head",
+  ],
+  ["hypoglossal", "CN XII · Motor\nTongue movement"],
+];
+const ROMAN = [
+  "i",
+  "ii",
+  "iii",
+  "iv",
+  "v",
+  "vi",
+  "vii",
+  "viii",
+  "ix",
+  "x",
+  "xi",
+  "xii",
+];
+function cranialNote(term) {
+  const words = term
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]/g, " ")
+    .split(/\s+/);
+  for (const [name, note] of CRANIAL)
+    if (words.some((w) => w.startsWith(name))) return note;
+  // "CN X" or "cranial nerve 10" style names
+  const i = words.findIndex((w) => w === "cn" || w === "nerve");
+  const n = words[i + 1];
+  if (i >= 0 && n) {
+    const k = ROMAN.includes(n) ? ROMAN.indexOf(n) : +n - 1;
+    if (CRANIAL[k]) return CRANIAL[k][1];
+  }
+  return "";
+}
+const noteFor = (kind, term) =>
+  kind === "lab"
+    ? NOTES[term.toLowerCase()] || ""
+    : kind === "cranial"
+      ? cranialNote(term)
+      : "";
+
 const isMac = process.platform === "darwin";
 const sips = (...args) => execFileSync("sips", args, { stdio: "ignore" });
 
@@ -124,12 +192,11 @@ for (const { dir, quiz, notes } of DECKS) {
   for (const f of files) {
     const img = `${dir}/${f}`;
     if (old[img]) {
-      cards.push({
-        ...old[img],
-        def: (old[img].def || "").replace(/^Model #[0-9-]+\n?/, ""),
-        quiz,
-        img,
-      });
+      // keep your hand edits; fill in a description if the card has none yet
+      const def = (old[img].def || "").replace(/^Model #[0-9-]+\n?/, "");
+      const fill =
+        !def && notes === "cranial" ? noteFor(notes, old[img].term) : "";
+      cards.push({ ...old[img], def: def || fill, quiz, img });
       continue;
     }
     let term = f
@@ -138,7 +205,7 @@ for (const { dir, quiz, notes } of DECKS) {
       .replace(/[-_]+/g, " ")
       .trim();
     term = term.charAt(0).toUpperCase() + term.slice(1);
-    const def = notes ? NOTES[term.toLowerCase()] || "" : "";
+    const def = noteFor(notes, term);
     cards.push({ term, def, quiz, img });
   }
 }
