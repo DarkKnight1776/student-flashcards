@@ -2168,5 +2168,860 @@
     "term": "-zyme",
     "def": "ferment\n\nEx: enzyme",
     "quiz": "Quiz 4"
+  },
+  {
+    "term": "Plasma membrane — function",
+    "def": "Controls what enters and leaves the cell (selectively permeable). Also handles cell communication and recognition.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Nucleus — function",
+    "def": "Stores the DNA and directs the cell's activities (controls which proteins get made).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Ribosome — function",
+    "def": "Site of protein synthesis.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Mitochondria — function",
+    "def": "Make ATP (energy) by aerobic cellular respiration.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Golgi apparatus — function",
+    "def": "Modifies, sorts and packages proteins and lipids into vesicles, then ships them to where they need to go (secretion, membrane, lysosomes).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Rough ER — function",
+    "def": "Studded with ribosomes. Makes, folds and transports proteins (especially ones that will be secreted or put in the membrane).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Diffusion",
+    "def": "Net movement of particles from an area of HIGH concentration to LOW concentration (down the gradient). Passive, no ATP.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Osmosis",
+    "def": "Diffusion of WATER across a selectively permeable membrane, toward the side with more solute (less water).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Hypotonic solution",
+    "def": "Lower solute concentration than the cell.\nWater moves INTO the cell → cell swells and may burst (lyse).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Hypertonic solution",
+    "def": "Higher solute concentration than the cell.\nWater moves OUT of the cell → cell shrinks (crenates).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Isotonic solution",
+    "def": "Same solute concentration as the cell.\nNo net water movement → cell keeps its shape (ex: 0.9% normal saline).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Axial skeleton",
+    "def": "Skull, vertebral column, ribs and sternum (plus hyoid and ear ossicles).\nForms the body's axis; support and protection.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Appendicular skeleton",
+    "def": "Upper and lower limbs + pectoral girdle (shoulder) and pelvic girdle (hip).\nMainly for movement.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Simple squamous epithelium — function",
+    "def": "Rapid diffusion and filtration.\nEx: alveoli of lungs, capillary walls, glomeruli of kidney.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Simple columnar epithelium — function",
+    "def": "Absorption and secretion (has goblet cells, may have microvilli).\nEx: lining of stomach and intestines.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Pseudostratified columnar epithelium — function",
+    "def": "Secretes mucus and moves it with cilia.\nEx: trachea and upper respiratory tract.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Stratified squamous epithelium — function",
+    "def": "Protection against abrasion.\nEx: epidermis (keratinized), mouth, esophagus, vagina.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Areolar connective tissue — function",
+    "def": "Loose CT that wraps and cushions organs, holds tissue fluid, and fights infection. Found under most epithelia.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Adipose tissue — function",
+    "def": "Stores fat (energy reserve), insulates, and cushions organs.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Dense regular connective tissue — function",
+    "def": "Parallel collagen fibers give great strength in one direction.\nEx: tendons and ligaments.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Cartilage — function",
+    "def": "Flexible support with no blood vessels.\nHyaline: smooth joint surfaces (less friction). Fibrocartilage: shock absorption (discs, menisci). Elastic: shape that bends (ear, epiglottis).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Skeletal muscle — key features",
+    "def": "Voluntary, striated, multinucleated, long cylindrical fibers. Moves the skeleton.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Cardiac muscle — key features",
+    "def": "Involuntary, striated, usually one nucleus, branched cells joined by intercalated discs. Only in the heart; pumps blood.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Smooth muscle — key features",
+    "def": "Involuntary, NOT striated, one nucleus, spindle-shaped cells. In walls of hollow organs and blood vessels; moves substances through them.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Integumentary system — components",
+    "def": "Skin (epidermis + dermis), hair, nails, and glands (sweat and sebaceous). Hypodermis sits underneath.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Integumentary system — functions",
+    "def": "Protection (physical, chemical, immune), sensation, thermoregulation, prevents water loss, excretion, vitamin D synthesis, fat storage.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Functions of bone tissue",
+    "def": "Support, protection, movement (levers for muscles), mineral storage (calcium, phosphate), blood cell formation (red marrow), fat storage (yellow marrow).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Layers of the epidermis (deep → superficial)",
+    "def": "Stratum basale → spinosum → granulosum → lucidum (thick skin only) → corneum.\nMnemonic (superficial → deep): Come Let's Get Sun Burned.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Keratin",
+    "def": "Tough, fibrous protein made by keratinocytes. Makes skin waterproof and durable; makes up hair and nails.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Melanin",
+    "def": "Brown-black pigment made by melanocytes in the stratum basale. Gives skin color and protects DNA from UV light.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Cyanosis",
+    "def": "Bluish skin. Cause: low blood oxygen (poorly oxygenated hemoglobin).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Erythema",
+    "def": "Redness of the skin. Cause: increased blood flow in the dermis (exercise, heat, inflammation, sunburn, embarrassment).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Bronzing",
+    "def": "Golden-brown / bronze skin. Cause: Addison's disease (adrenal cortex insufficiency).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Pallor",
+    "def": "Pale skin. Cause: reduced blood flow or low hemoglobin (anemia, shock, fear, low blood pressure).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Hematoma",
+    "def": "A bruise. Cause: blood escaped from vessels and clotted in the tissue.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Basal cell carcinoma",
+    "def": "Most common skin cancer, least dangerous. Starts in stratum basale cells; rarely spreads (metastasizes). Shiny bump, often with a central crater.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Squamous cell carcinoma",
+    "def": "Starts in keratinocytes of the stratum spinosum. Scaly, red patch or sore. Can spread to lymph nodes if not removed.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Malignant melanoma",
+    "def": "Cancer of melanocytes. Most deadly skin cancer; spreads quickly. Use ABCDE: Asymmetry, Border irregular, Color varies, Diameter > 6 mm, Evolving.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "First-degree burn",
+    "def": "Epidermis only. Red, painful, slight swelling, no blisters (ex: sunburn). Heals in a few days.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Second-degree burn",
+    "def": "Epidermis + part of the dermis. Red, very painful, BLISTERS. Heals in weeks, may scar.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Third-degree burn",
+    "def": "Full thickness: epidermis and all of the dermis (may go deeper). White, gray or charred; not painful at the center (nerve endings destroyed). Needs skin grafts.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Epiphysis",
+    "def": "Enlarged END of a long bone. Spongy bone with red marrow inside; growth plate (epiphyseal plate) between it and the shaft.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Diaphysis",
+    "def": "SHAFT of a long bone. Compact bone around the medullary cavity (yellow marrow).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Articular cartilage",
+    "def": "Hyaline cartilage covering the ends of bones at joints. Reduces friction and absorbs shock.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Osteoblasts",
+    "def": "Bone-BUILDING cells. Make new bone matrix.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Osteoclasts",
+    "def": "Large cells that BREAK DOWN (resorb) bone matrix, releasing calcium.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Osteocytes",
+    "def": "Mature bone cells trapped in lacunae. Maintain the bone matrix.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Central canal (Haversian canal)",
+    "def": "Channel in the center of an osteon carrying blood vessels and nerves.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Lacuna",
+    "def": "Small cavity in bone matrix that holds an osteocyte.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Canaliculi",
+    "def": "Tiny canals connecting lacunae to each other and to the central canal, so osteocytes can share nutrients and wastes.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Osteon",
+    "def": "Basic structural unit of compact bone: rings of matrix (lamellae) around a central canal.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Closed (simple) fracture",
+    "def": "Bone breaks but does NOT break through the skin.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Open (compound) fracture",
+    "def": "Bone ends break through the skin.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Displaced fracture",
+    "def": "Bone ends are out of normal alignment.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Nondisplaced fracture",
+    "def": "Bone ends stay in normal alignment.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Greenstick fracture",
+    "def": "Incomplete break: one side breaks, the other bends. Common in children.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Comminuted fracture",
+    "def": "Bone shatters into 3 or more pieces.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Synovial joint",
+    "def": "Bones separated by a fluid-filled joint cavity. Freely movable (ex: knee, shoulder).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Fibrous joint",
+    "def": "Bones joined by dense fibrous connective tissue, no cavity. Little or no movement (ex: skull sutures).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Cartilaginous joint",
+    "def": "Bones joined by cartilage, no cavity. Slight movement (ex: pubic symphysis, intervertebral discs).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Diarthrosis",
+    "def": "Freely movable joint (ex: shoulder, knee). All synovial joints.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Amphiarthrosis",
+    "def": "Slightly movable joint (ex: pubic symphysis, intervertebral discs).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Synarthrosis",
+    "def": "Immovable joint (ex: skull sutures).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Functional characteristics of muscle",
+    "def": "1. Excitability (responds to stimuli)\n2. Contractility (shortens forcefully)\n3. Extensibility (can be stretched)\n4. Elasticity (recoils to resting length)",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Events required for skeletal muscle contraction",
+    "def": "1. Nerve signal reaches the NMJ → ACh released.\n2. ACh binds receptors → action potential spreads along the sarcolemma and down T-tubules.\n3. Sarcoplasmic reticulum releases Ca2+.\n4. Ca2+ binds troponin → tropomyosin moves, exposing binding sites on actin.\n5. Myosin heads bind actin (cross-bridges) and pull, using ATP → filaments slide, sarcomere shortens.\nRelaxation: ACh broken down by acetylcholinesterase, Ca2+ pumped back into SR.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Motor unit",
+    "def": "One motor neuron + all the muscle fibers it controls.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Sarcomere",
+    "def": "Basic contractile unit of a muscle fiber, from one Z disc to the next.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Muscle twitch",
+    "def": "One quick contraction and relaxation of a muscle fiber in response to a single stimulus (latent, contraction, relaxation phases).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Action potential",
+    "def": "Rapid, traveling reversal of membrane voltage: depolarization (Na+ in) then repolarization (K+ out). The 'signal' of neurons and muscle fibers.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Neuromuscular junction (NMJ)",
+    "def": "Synapse where a motor neuron's axon terminal meets a skeletal muscle fiber. Releases ACh.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Functions of the peripheral nervous system",
+    "def": "Connects the CNS to the rest of the body: carries sensory (afferent) signals TO the CNS and motor (efferent) commands FROM the CNS to muscles and glands.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Saltatory conduction",
+    "def": "On a myelinated axon, the action potential 'jumps' from one node of Ranvier to the next. Much faster than on unmyelinated axons.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Neuron interior vs. exterior (at rest)",
+    "def": "Inside is NEGATIVE (about -70 mV) compared to outside.\nInside: more K+ and negative proteins. Outside: more Na+ and Cl-.\nKept that way by the Na+/K+ pump (3 Na+ out, 2 K+ in) and K+ leak channels.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Anatomy",
+    "def": "Study of body STRUCTURE (form).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Physiology",
+    "def": "Study of body FUNCTION (how parts work).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Histology",
+    "def": "Study of TISSUES (microscopic anatomy).",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Homeostasis",
+    "def": "The body's ability to keep a stable internal environment (temperature, pH, blood glucose, etc.) despite outside changes. Mostly through negative feedback.",
+    "quiz": "Final: Ch 1-11"
+  },
+  {
+    "term": "Functions of the spinal cord",
+    "def": "1. Conduction: carries sensory info UP to the brain and motor commands DOWN.\n2. Locomotion: networks that coordinate walking movements.\n3. Reflexes: fast, involuntary responses.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Medullary cone (conus medullaris)",
+    "def": "The tapered lower end of the spinal cord, around L1-L2.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Cauda equina",
+    "def": "'Horse's tail': the bundle of spinal nerve roots that continue below the medullary cone through the lower vertebral canal.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Regions of the spinal cord",
+    "def": "Cervical, thoracic, lumbar, sacral (and coccygeal).\nCervical enlargement → nerves to upper limbs. Lumbar enlargement → nerves to lower limbs.\n31 pairs of spinal nerves: 8 C, 12 T, 5 L, 5 S, 1 Co.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Gray matter — what and where",
+    "def": "Neuron cell bodies, dendrites and synapses (no myelin).\nSpinal cord: INSIDE (butterfly/H shape).\nBrain: OUTSIDE (cerebral cortex) plus deep nuclei.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "White matter — what and where",
+    "def": "Bundles of myelinated axons (tracts) that carry signals.\nSpinal cord: OUTSIDE.\nBrain: INSIDE, under the cortex.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Anterior (ventral) root",
+    "def": "Carries MOTOR (efferent) axons out of the spinal cord. Their cell bodies are in the anterior horn of gray matter.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Posterior (dorsal) root",
+    "def": "Carries SENSORY (afferent) axons into the spinal cord. Their cell bodies sit in the posterior (dorsal) root ganglion.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "How a spinal nerve attaches to the cord",
+    "def": "The anterior root (motor) and posterior root (sensory) join just outside the cord to form one spinal nerve, which is mixed (motor + sensory).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "The 5 spinal nerve plexuses",
+    "def": "1. Cervical (C1-C4)\n2. Brachial (C5-T1)\n3. Lumbar (L1-L4)\n4. Sacral (L4-S4)\n5. Coccygeal (S4-Co1)\nPlexuses are webs formed by the anterior rami. Thoracic nerves (T2-T12) don't form a plexus; they become intercostal nerves.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Cervical plexus — major nerve",
+    "def": "Phrenic nerve → diaphragm (breathing). 'C3, 4, 5 keeps the diaphragm alive.'",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Brachial plexus — major nerves",
+    "def": "Axillary, musculocutaneous, radial, median, ulnar. Supply the shoulder and upper limb.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Lumbar plexus — major nerves",
+    "def": "Femoral (anterior thigh, quadriceps) and obturator (medial thigh, adductors). Also iliohypogastric, ilioinguinal, genitofemoral, lateral femoral cutaneous.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Sacral plexus — major nerves",
+    "def": "Sciatic nerve (largest nerve; splits into tibial and common fibular), superior and inferior gluteal, pudendal.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Coccygeal plexus",
+    "def": "Tiny plexus from S4-Co1; supplies skin over the coccyx and some pelvic floor muscle.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Reflex",
+    "def": "A quick, involuntary, automatic response to a stimulus.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "How reflexes differ from other motor actions",
+    "def": "Involuntary (no conscious decision), very fast, the same response every time, and often handled by the spinal cord without the brain.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Components of a reflex arc (in order)",
+    "def": "1. Receptor\n2. Sensory (afferent) neuron\n3. Integration center in the CNS (often interneurons)\n4. Motor (efferent) neuron\n5. Effector (muscle or gland)",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Muscle spindle stretch reflex",
+    "def": "Muscle spindles sense the muscle being stretched → the same muscle CONTRACTS to resist the stretch. Maintains tone and posture.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Golgi tendon reflex",
+    "def": "Golgi tendon organs sense high TENSION in a tendon → the muscle RELAXES to prevent injury.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Patellar (knee-jerk) reflex",
+    "def": "Example of a stretch reflex: tapping the patellar ligament stretches the quadriceps → quadriceps contract and the leg kicks. Monosynaptic; tests spinal segments L2-L4 (femoral nerve).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Endoneurium",
+    "def": "Connective tissue around each individual nerve fiber (axon).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Perineurium",
+    "def": "Connective tissue wrapping a fascicle (bundle of nerve fibers).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Epineurium",
+    "def": "Outer connective tissue covering the whole nerve.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Frontal lobe — function",
+    "def": "Voluntary movement (primary motor cortex), planning, decision-making, personality, speech production (Broca's area).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Parietal lobe — function",
+    "def": "Body sensation (touch, pain, temperature; primary somatosensory cortex) and spatial awareness.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Temporal lobe — function",
+    "def": "Hearing, smell, memory, language comprehension (Wernicke's area).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Occipital lobe — function",
+    "def": "Vision.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Insula — function",
+    "def": "Taste, visceral (gut) sensations, emotion.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Spinal regions vs. spinal plexuses",
+    "def": "Regions = sections of the cord/vertebrae: cervical, thoracic, lumbar, sacral, coccygeal.\nPlexuses = nerve networks from anterior rami: cervical, brachial, lumbar, sacral, coccygeal.\nThe thoracic region has NO plexus.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Cerebrum — location and function",
+    "def": "Largest part of the brain, on top. Conscious thought, sensation, voluntary movement, memory, language.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Cerebellum — location and function",
+    "def": "Back of the brain, under the occipital lobes. Coordination, balance, posture, smooth movement, motor learning.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Diencephalon — location and function",
+    "def": "Between the cerebrum and brainstem.\nThalamus: relay station sending sensory info to the cortex.\nHypothalamus: homeostasis (temperature, hunger, thirst), controls ANS and pituitary.\nEpithalamus: pineal gland (melatonin).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Components of the spinal cord",
+    "def": "Gray matter: posterior horns (sensory), anterior horns (motor), lateral horns (autonomic, T1-L2).\nWhite matter: columns of ascending and descending tracts.\nCentral canal (CSF), meninges, spinal nerve roots.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Cerebrospinal fluid (CSF)",
+    "def": "Clear fluid made by choroid plexuses in the ventricles. Cushions the brain (buoyancy), keeps the chemical environment stable, and carries nutrients and wastes. Flows through ventricles, central canal and subarachnoid space.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Midbrain — function",
+    "def": "Visual and auditory reflexes (superior and inferior colliculi), eye movement (CN III, IV), motor control (substantia nigra).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Pons — function",
+    "def": "Relays signals between the cerebrum and cerebellum; helps regulate breathing; nuclei for CN V-VIII.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Medulla oblongata — function",
+    "def": "Vital centers: heart rate (cardiac), blood pressure (vasomotor) and breathing (respiratory). Also reflexes: coughing, sneezing, swallowing, vomiting.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Brainstem — parts",
+    "def": "Midbrain, pons, medulla oblongata. Connects the brain to the spinal cord.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Meninges (outer → inner)",
+    "def": "Dura mater (tough, outermost) → arachnoid mater (web-like, middle) → pia mater (thin, clings to brain).\nCSF flows in the subarachnoid space.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Somatic vs. autonomic nervous system",
+    "def": "Somatic: voluntary, controls skeletal muscle, ONE motor neuron from CNS to muscle, releases ACh, always excitatory.\nAutonomic: involuntary, controls smooth muscle, cardiac muscle and glands, TWO-neuron chain (preganglionic + postganglionic), releases ACh or NE, can excite or inhibit.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Adrenal glands and the sympathetic nervous system",
+    "def": "The adrenal medulla acts like a modified sympathetic ganglion. Sympathetic preganglionic fibers go straight to it, and it releases epinephrine (mostly) and norepinephrine into the blood. This spreads and prolongs the fight-or-flight response.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "4 unique 'superpowers' of the sympathetic system",
+    "def": "Some targets get ONLY sympathetic fibers:\n1. Adrenal medulla (epinephrine release)\n2. Sweat glands (cooling)\n3. Arrector pili muscles (goosebumps)\n4. Most blood vessels (vasomotor tone controls blood pressure)",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Functions of the sympathetic nervous system",
+    "def": "Fight or flight: increases heart rate and force, raises blood pressure, dilates bronchioles and pupils, releases glucose, sends blood to skeletal muscles, slows digestion and urination, sweating.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Functions of the parasympathetic nervous system",
+    "def": "Rest and digest: slows heart rate, constricts pupils and bronchioles, boosts digestion (saliva, GI motility and secretions), urination, defecation, sexual arousal.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Sympathetic — structure",
+    "def": "Origin: thoracolumbar (T1-L2).\nShort preganglionic, long postganglionic neurons.\nGanglia near the spinal cord (sympathetic chain).\nPreganglionic releases ACh; postganglionic releases mostly NOREPINEPHRINE.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Parasympathetic — structure",
+    "def": "Origin: craniosacral (CN III, VII, IX, X and S2-S4).\nLong preganglionic, short postganglionic neurons.\nGanglia in or near the target organ.\nBoth neurons release ACETYLCHOLINE.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Cranial nerves in order (sensory / motor / both)",
+    "def": "I Olfactory - S\nII Optic - S\nIII Oculomotor - M\nIV Trochlear - M\nV Trigeminal - B\nVI Abducens - M\nVII Facial - B\nVIII Vestibulocochlear - S\nIX Glossopharyngeal - B\nX Vagus - B\nXI Accessory - M\nXII Hypoglossal - M\nMnemonic: Some Say Marry Money But My Brother Says Big Brains Matter More",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN I — Olfactory",
+    "def": "Sensory. Smell.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN II — Optic",
+    "def": "Sensory. Vision.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN III — Oculomotor",
+    "def": "Motor. Most eye movements, raises eyelid, constricts pupil, focuses lens (parasympathetic).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN IV — Trochlear",
+    "def": "Motor. Superior oblique muscle (eye moves down and out).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN V — Trigeminal",
+    "def": "Both. Sensation of the face; muscles of chewing.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN VI — Abducens",
+    "def": "Motor. Lateral rectus muscle (eye moves laterally/abducts).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN VII — Facial",
+    "def": "Both. Facial expression, taste (anterior 2/3 of tongue), tears and saliva.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN VIII — Vestibulocochlear",
+    "def": "Sensory. Hearing (cochlear) and balance/equilibrium (vestibular).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN IX — Glossopharyngeal",
+    "def": "Both. Taste (posterior 1/3 of tongue), swallowing, saliva (parotid gland), blood pressure/O2 sensing.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN X — Vagus",
+    "def": "Both. Main parasympathetic nerve to heart, lungs and GI tract; swallowing and speech (pharynx, larynx); visceral sensation.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN XI — Accessory",
+    "def": "Motor. Sternocleidomastoid and trapezius (head turning, shoulder shrug).",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "CN XII — Hypoglossal",
+    "def": "Motor. Tongue movement.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "Targets (effectors) of the autonomic nervous system",
+    "def": "Cardiac muscle, smooth muscle and glands.",
+    "quiz": "Final: Ch 12-14"
+  },
+  {
+    "term": "What is a group of similar cells working together called?",
+    "def": "A tissue.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "A myoblast is found in which organ system?",
+    "def": "Muscular system. Myoblasts are embryonic cells that fuse to form skeletal muscle fibers.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "The ear is ___ to the eye.",
+    "def": "Lateral (and posterior).",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "The 2 layers of the skin",
+    "def": "Epidermis and dermis.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Which skin cell produces melanin?",
+    "def": "Melanocyte.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "The glenoid cavity is on which bone?",
+    "def": "Scapula.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Which cell builds bone?",
+    "def": "Osteoblast.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Triceps brachii is the antagonist of which muscle?",
+    "def": "Biceps brachii.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Neurotransmitter released at the neuromuscular junction",
+    "def": "Acetylcholine (ACh).",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Function of myelin in an action potential",
+    "def": "Insulates the axon so the action potential jumps node to node (saltatory conduction) → much faster signal.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "How many pairs of cranial nerves?",
+    "def": "12 pairs.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Define homeostasis",
+    "def": "Keeping a stable internal environment despite outside changes.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Parts of a negative feedback loop",
+    "def": "Stimulus → receptor (sensor) → control center → effector → response that REVERSES the stimulus.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Pectoral vs. pelvic girdle",
+    "def": "Pectoral: clavicles + scapulae; attaches the arms; loosely attached → lots of mobility.\nPelvic: two hip bones (+ sacrum); attaches the legs; firmly attached to the axial skeleton → stability, bears weight, protects pelvic organs.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Most important cranial nerve for the parasympathetic system",
+    "def": "Vagus nerve (CN X).",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Brain structure that is the 'boss' of the ANS and endocrine system",
+    "def": "Hypothalamus.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Parasympathetic tone",
+    "def": "Constant background parasympathetic activity at rest. Keeps heart rate down and keeps the digestive and urinary tracts working normally.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Sympathetic tone (vasomotor tone)",
+    "def": "Constant background sympathetic activity that keeps blood vessels partly constricted, maintaining blood pressure.",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Excitation-contraction coupling requires which ion from the SR?",
+    "def": "Calcium (Ca2+).",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Steps of an action potential",
+    "def": "1. Resting potential about -70 mV.\n2. Stimulus brings the membrane to threshold (about -55 mV).\n3. Depolarization: voltage-gated Na+ channels open, Na+ rushes IN (up to about +30 mV).\n4. Repolarization: Na+ channels close, K+ channels open, K+ flows OUT.\n5. Hyperpolarization: K+ channels close slowly, so voltage dips below rest.\n6. Back to rest (Na+/K+ pump and leak channels).",
+    "quiz": "Final: Quick review"
+  },
+  {
+    "term": "Cornea",
+    "def": "Clear front of the eye. Lets light in and does most of the light bending (refraction).",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Lens",
+    "def": "Fine-tunes focus by changing shape (accommodation) to focus light on the retina.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Retina",
+    "def": "Inner layer with photoreceptors (rods and cones). Converts light into nerve signals.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Cone photoreceptors",
+    "def": "Color vision and sharp detail in bright light. Packed in the fovea.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Rod photoreceptors",
+    "def": "Vision in dim light (night vision) and peripheral vision. Black and white only.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Macula lutea",
+    "def": "Yellow spot in the center of the retina containing the fovea. Sharpest, most detailed vision.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Optic disc",
+    "def": "Where the optic nerve and blood vessels leave the eye. No photoreceptors → the blind spot.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Ciliary body",
+    "def": "Ciliary muscle changes the lens shape for focusing; ciliary processes make aqueous humor.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Tympanic membrane",
+    "def": "Eardrum. Vibrates when sound waves hit it and passes the vibrations to the ossicles.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Malleus, incus, stapes",
+    "def": "The 3 ear ossicles (hammer, anvil, stirrup). Amplify vibrations and pass them from the eardrum to the oval window.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Vestibule",
+    "def": "Contains the utricle and saccule. Static equilibrium: senses head position and straight-line (linear) acceleration.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Cochlea",
+    "def": "Snail-shaped; hearing. The spiral organ (organ of Corti) turns vibrations into nerve signals.",
+    "quiz": "Final: Ch 15 senses"
+  },
+  {
+    "term": "Semicircular canals",
+    "def": "Dynamic equilibrium: sense rotation of the head.",
+    "quiz": "Final: Ch 15 senses"
   }
 ]

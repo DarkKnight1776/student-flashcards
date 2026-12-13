@@ -226,6 +226,30 @@
         font-size: 32px;
         font-weight: 420;
       }
+      /* Long cards (final exam answers) get smaller text so they fit */
+      .face-text.term.md {
+        font-size: 30px;
+      }
+      .face-text.term.sm {
+        font-size: 24px;
+      }
+      .face-text.def.md {
+        font-size: 24px;
+      }
+      .face-text.def.sm {
+        font-size: 19px;
+      }
+      .face-text.def.xs {
+        font-size: 16px;
+        line-height: 1.45;
+      }
+      .face-text.list {
+        text-align: left;
+      }
+      .face:not(.pic-face) {
+        overflow-y: auto;
+        align-items: safe center;
+      }
 
       .controls {
         display: flex;
@@ -1035,11 +1059,28 @@
         <polygon points="64,42 44,40 54,26" fill="#6f2877"/>
       </svg>`;
 
+      // Smaller text for long cards; long multi-line answers read better left-aligned
+      function sizeClass(text, kind) {
+        const n = (text || "").length;
+        const lines = (text || "").split("\n").length;
+        if (kind === "term") return n > 70 ? " sm" : n > 32 ? " md" : "";
+        let c =
+          n > 340 || lines > 9
+            ? " xs"
+            : n > 170 || lines > 5
+              ? " sm"
+              : n > 110
+                ? " md"
+                : "";
+        if (lines > 2 && n > 200) c += " list";
+        return c;
+      }
+
       function frontFace(card) {
         const tag = card.quiz ? " · " + esc(card.quiz) : "";
         if (!card.img) {
           return `<span class="face-label">Term${tag}</span>
-                <p class="face-text term">${esc(card.term)}</p>`;
+                <p class="face-text term${sizeClass(card.term, "term")}">${esc(card.term)}</p>`;
         }
         let pin = "";
         if (Array.isArray(card.pin) && card.pin.length === 2) {
@@ -1057,7 +1098,7 @@
         const tag = card.quiz ? " · " + esc(card.quiz) : "";
         if (!card.img) {
           return `<span class="face-label">Definition${tag}</span>
-                <p class="face-text def">${esc(card.def)}</p>`;
+                <p class="face-text def${sizeClass(card.def, "def")}">${esc(card.def)}</p>`;
         }
         return `<span class="face-label">Answer${tag}</span>
                 <div class="back-stack">
