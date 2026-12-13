@@ -636,12 +636,6 @@
     "img": "img/muscles/Depressor-labii-inferioris.png"
   },
   {
-    "term": "Extensor digitorum longus",
-    "def": "",
-    "quiz": "Muscles",
-    "img": "img/muscles/Extensor-digitorum-longus.png"
-  },
-  {
     "term": "Fibularis",
     "def": "",
     "quiz": "Muscles",
@@ -658,6 +652,12 @@
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Flexor-carpi-ulnaris.png"
+  },
+  {
+    "term": "Flexor digitorum longus",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Flexor-digitorum-longus.png"
   },
   {
     "term": "Gastrocnemius",
