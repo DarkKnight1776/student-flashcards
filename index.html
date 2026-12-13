@@ -1419,7 +1419,7 @@
           const data = await r.json().catch(() => ({}));
           if (!r.ok || data.success === false)
             throw new Error(data.message || "failed");
-          fbStatus.textContent = "Thanks! Sent.";
+          fbStatus.textContent = "Thanks! I'll read it soon.";
           fbMsg.value = "";
           fbEmail.value = "";
           setTimeout(closeFeedback, 1400);
