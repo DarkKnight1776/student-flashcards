@@ -606,10 +606,40 @@
     "img": "img/muscles/Adductor-magnus.png"
   },
   {
+    "term": "Biceps brachii",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Biceps-brachii.png"
+  },
+  {
+    "term": "Biceps femoris",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Biceps-femoris.png"
+  },
+  {
     "term": "Extensor digitorum longus",
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Extensor-digitorum-longus.png"
+  },
+  {
+    "term": "Fibularis",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Fibularis.png"
+  },
+  {
+    "term": "Gastrocnemius",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Gastrocnemius.png"
+  },
+  {
+    "term": "Gluteus maximus",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Gluteus-maximus.png"
   },
   {
     "term": "Gracilis",
@@ -618,10 +648,40 @@
     "img": "img/muscles/Gracilis.png"
   },
   {
+    "term": "Iliacus",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Iliacus.png"
+  },
+  {
     "term": "Iliotibial band",
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Iliotibial-band.png"
+  },
+  {
+    "term": "Pectoralis major",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Pectoralis-major.png"
+  },
+  {
+    "term": "Pectoralis minor",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Pectoralis-minor.png"
+  },
+  {
+    "term": "Psoas major",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Psoas-major.png"
+  },
+  {
+    "term": "Rectus abdominis",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Rectus-abdominis.png"
   },
   {
     "term": "Rectus femoris",
@@ -634,6 +694,24 @@
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Sartorius.png"
+  },
+  {
+    "term": "Semitendinosus",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Semitendinosus.png"
+  },
+  {
+    "term": "Serratus anterior",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Serratus-anterior.png"
+  },
+  {
+    "term": "Soleus",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Soleus.png"
   },
   {
     "term": "Tensor fascia latae",
