@@ -1369,12 +1369,10 @@
 
       // Special thanks line at the bottom of the feedback box.
       // Put the name between the quotes. Leave it empty ("") to hide the line.
-      const THANKS_NAME = "";
+      const THANKS_NAME = "Luca Alcantara";
       if (THANKS_NAME) {
         const t = document.getElementById("fbThanks");
-        t.textContent =
-          "Special thanks to " +
-          "Luca Alcantara for helping supply pictures and guidance for the lab quiz cards.";
+        t.textContent = "Special thanks to " + THANKS_NAME;
         t.hidden = false;
       }
       const fbOverlay = document.getElementById("fbOverlay");
