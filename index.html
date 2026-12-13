@@ -795,13 +795,24 @@
         font-size: 13px;
         color: var(--sub);
       }
-      .fb-thanks {
-        margin: 16px 0 0;
-        padding-top: 12px;
-        border-top: 1px solid var(--line);
+      .side-col {
+        width: 168px;
+        flex-shrink: 0;
+      }
+      .side-col .sidebar {
+        width: auto;
+      }
+      .side-thanks {
+        margin: 12px 4px 0;
         font-size: 12px;
+        line-height: 1.4;
         color: var(--sub);
         text-align: center;
+      }
+      @media (max-width: 700px) {
+        .side-col {
+          width: 100%;
+        }
       }
       .fb-status.bad {
         color: #c0392b;
@@ -841,7 +852,6 @@
             Send
           </button>
         </div>
-        <p id="fbThanks" class="fb-thanks" hidden></p>
       </form>
     </div>
     <div id="wordsOverlay" class="overlay" hidden>
@@ -873,6 +883,8 @@
       let menuOpen = false;
 
       const ALWAYS_SHOW = ["Lab Quiz Final", "Cranial Nerves"];
+      // Shown under the Study Set box. Leave it empty ("") to hide the line.
+      const THANKS_NAME = "Luca Alcantara";
       const THEME_KEY = "ap1-theme";
       const QUIZ_KEY = "ap1-selected-quizzes";
       const QUIZ_LABELS = {
@@ -1307,6 +1319,7 @@
         }
       </div>
 
+      <div class="side-col">
       <div class="sidebar">
         <div class="sidebar-label">Study Set</div>
         <div class="quiz-list">
@@ -1324,6 +1337,8 @@
           <span id="wordsSub" class="sub">${wc.on} of ${wc.total} checked</span>
         </button>
         <button id="fbBtn" class="fb-link">Send feedback</button>
+      </div>
+      ${THANKS_NAME ? `<p class="side-thanks">Special thanks to ${esc(THANKS_NAME)}</p>` : ""}
       </div>
     </div>
   `;
@@ -1367,14 +1382,6 @@
       // ---------- Feedback (sent by email through Web3Forms) ----------
       const FEEDBACK_KEY = "4807fc44-cc5e-4fa3-8c76-b2b0bebb1275";
 
-      // Special thanks line at the bottom of the feedback box.
-      // Put the name between the quotes. Leave it empty ("") to hide the line.
-      const THANKS_NAME = "Luca Alcantara";
-      if (THANKS_NAME) {
-        const t = document.getElementById("fbThanks");
-        t.textContent = "Special thanks to " + THANKS_NAME;
-        t.hidden = false;
-      }
       const fbOverlay = document.getElementById("fbOverlay");
       const fbForm = document.getElementById("fbForm");
       const fbMsg = document.getElementById("fbMsg");
