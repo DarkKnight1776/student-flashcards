@@ -618,6 +618,12 @@
     "img": "img/muscles/Biceps-femoris.png"
   },
   {
+    "term": "Depressor labii inferioris",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Depressor-labii-inferioris.png"
+  },
+  {
     "term": "Extensor digitorum longus",
     "def": "",
     "quiz": "Muscles",
@@ -660,6 +666,30 @@
     "img": "img/muscles/Iliotibial-band.png"
   },
   {
+    "term": "Levator labii superioris",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Levator-labii-superioris.png"
+  },
+  {
+    "term": "Masseter",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Masseter.png"
+  },
+  {
+    "term": "Orbicularis oculi",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Orbicularis-oculi.png"
+  },
+  {
+    "term": "Orbicularis oris",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Orbicularis-oris.png"
+  },
+  {
     "term": "Pectoralis major",
     "def": "",
     "quiz": "Muscles",
@@ -688,6 +718,12 @@
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Rectus-femoris.png"
+  },
+  {
+    "term": "Risorius",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Risorius.png"
   },
   {
     "term": "Sartorius",
@@ -742,5 +778,11 @@
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Vastus-medialis.png"
+  },
+  {
+    "term": "Zygomaticus major",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Zygomaticus-major.png"
   }
 ]
