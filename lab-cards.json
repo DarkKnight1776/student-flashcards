@@ -606,6 +606,12 @@
     "img": "img/muscles/Adductor-magnus.png"
   },
   {
+    "term": "Extensor digitorum longus",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Extensor-digitorum-longus.png"
+  },
+  {
     "term": "Gracilis",
     "def": "",
     "quiz": "Muscles",
@@ -634,6 +640,12 @@
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Tensor-fascia-latae.png"
+  },
+  {
+    "term": "Tibialis anterior",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Tibialis-anterior.png"
   },
   {
     "term": "Vastus intermedius",
