@@ -594,15 +594,63 @@
     "img": "img/cranial-nerves/Vestibulocochlear-VIII.jpg"
   },
   {
-    "term": "Pasted 2026 12 13 at 12.29.45 PM",
+    "term": "Adductor longus",
     "def": "",
     "quiz": "Muscles",
-    "img": "img/muscles/Pasted 2026-12-13 at 12.29.45 PM.png"
+    "img": "img/muscles/Adductor-longus.png"
+  },
+  {
+    "term": "Adductor magnus",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Adductor-magnus.png"
+  },
+  {
+    "term": "Gracilis",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Gracilis.png"
+  },
+  {
+    "term": "Iliotibial band",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Iliotibial-band.png"
+  },
+  {
+    "term": "Rectus femoris",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Rectus-femoris.png"
+  },
+  {
+    "term": "Sartorius",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Sartorius.png"
+  },
+  {
+    "term": "Tensor fascia latae",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Tensor-fascia-latae.png"
+  },
+  {
+    "term": "Vastus intermedius",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Vastus-intermedius.png"
   },
   {
     "term": "Vastus lateralis",
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Vastus-lateralis.png"
+  },
+  {
+    "term": "Vastus medialis",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Vastus-medialis.png"
   }
 ]
