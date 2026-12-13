@@ -18,6 +18,7 @@ const { execFileSync } = require("child_process");
 const DECKS = [
   { dir: "img/lab-final", quiz: "Lab Quiz Final", notes: "lab" },
   { dir: "img/cranial-nerves", quiz: "Cranial Nerves", notes: "cranial" },
+  { dir: "img/muscles", quiz: "Muscles", notes: "none" },
 ];
 const OUT = "lab-cards.json";
 const MAX_PX = 1400; // longest side after shrinking
