@@ -795,6 +795,14 @@
         font-size: 13px;
         color: var(--sub);
       }
+      .fb-thanks {
+        margin: 16px 0 0;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+        font-size: 12px;
+        color: var(--sub);
+        text-align: center;
+      }
       .fb-status.bad {
         color: #c0392b;
       }
@@ -833,6 +841,7 @@
             Send
           </button>
         </div>
+        <p id="fbThanks" class="fb-thanks" hidden></p>
       </form>
     </div>
     <div id="wordsOverlay" class="overlay" hidden>
@@ -1357,6 +1366,17 @@
 
       // ---------- Feedback (sent by email through Web3Forms) ----------
       const FEEDBACK_KEY = "4807fc44-cc5e-4fa3-8c76-b2b0bebb1275";
+
+      // Special thanks line at the bottom of the feedback box.
+      // Put the name between the quotes. Leave it empty ("") to hide the line.
+      const THANKS_NAME = "";
+      if (THANKS_NAME) {
+        const t = document.getElementById("fbThanks");
+        t.textContent =
+          "Special thanks to " +
+          "Luca Alcantara for helping supply pictures and guidance for the lab quiz cards.";
+        t.hidden = false;
+      }
       const fbOverlay = document.getElementById("fbOverlay");
       const fbForm = document.getElementById("fbForm");
       const fbMsg = document.getElementById("fbMsg");
