@@ -618,6 +618,18 @@
     "img": "img/muscles/Biceps-femoris.png"
   },
   {
+    "term": "Brachioradialis",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Brachioradialis.png"
+  },
+  {
+    "term": "Deltoid",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Deltoid.png"
+  },
+  {
     "term": "Depressor labii inferioris",
     "def": "",
     "quiz": "Muscles",
@@ -634,6 +646,18 @@
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Fibularis.png"
+  },
+  {
+    "term": "Flexor carpi radialis",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Flexor-carpi-radialis.png"
+  },
+  {
+    "term": "Flexor carpi ulnaris",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Flexor-carpi-ulnaris.png"
   },
   {
     "term": "Gastrocnemius",
@@ -666,6 +690,18 @@
     "img": "img/muscles/Iliotibial-band.png"
   },
   {
+    "term": "Infraspinatus",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Infraspinatus.png"
+  },
+  {
+    "term": "Latissimus dorsi",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Latissimus-dorsi.png"
+  },
+  {
     "term": "Levator labii superioris",
     "def": "",
     "quiz": "Muscles",
@@ -690,6 +726,12 @@
     "img": "img/muscles/Orbicularis-oris.png"
   },
   {
+    "term": "Palmaris longus",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Palmaris-longus.png"
+  },
+  {
     "term": "Pectoralis major",
     "def": "",
     "quiz": "Muscles",
@@ -700,6 +742,12 @@
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Pectoralis-minor.png"
+  },
+  {
+    "term": "Pronator teres",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Pronator-teres.png"
   },
   {
     "term": "Psoas major",
@@ -750,16 +798,40 @@
     "img": "img/muscles/Soleus.png"
   },
   {
+    "term": "Subscapularis",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Subscapularis.png"
+  },
+  {
     "term": "Tensor fascia latae",
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Tensor-fascia-latae.png"
   },
   {
+    "term": "Teres major",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Teres-major.png"
+  },
+  {
     "term": "Tibialis anterior",
     "def": "",
     "quiz": "Muscles",
     "img": "img/muscles/Tibialis-anterior.png"
+  },
+  {
+    "term": "Trapezius",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Trapezius.png"
+  },
+  {
+    "term": "Triceps brachii",
+    "def": "",
+    "quiz": "Muscles",
+    "img": "img/muscles/Triceps-brachii.png"
   },
   {
     "term": "Vastus intermedius",
