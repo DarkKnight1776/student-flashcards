@@ -726,10 +726,112 @@
         font-size: 14px;
         padding: 60px 0;
       }
+      /* ---------- Feedback ---------- */
+      .fb-link {
+        display: block;
+        margin: 14px auto 0;
+        padding: 6px 4px;
+        border: 0;
+        background: none;
+        font-family: inherit;
+        font-size: 12px;
+        color: var(--sub);
+        cursor: pointer;
+        opacity: 0.8;
+      }
+      .fb-link:hover {
+        opacity: 1;
+        text-decoration: underline;
+      }
+      .fb-panel {
+        background: var(--paper);
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        box-shadow: var(--shadow-lg);
+        width: 100%;
+        max-width: 420px;
+        padding: 22px;
+      }
+      .fb-panel h2 {
+        margin: 0 0 4px;
+        font-size: 18px;
+      }
+      .fb-panel p {
+        margin: 0 0 14px;
+        font-size: 13px;
+        color: var(--sub);
+      }
+      .fb-panel textarea,
+      .fb-panel input[type="email"] {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        font-family: inherit;
+        font-size: 16px;
+        color: var(--ink);
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 10px 12px;
+        margin-bottom: 10px;
+      }
+      .fb-panel textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+      .fb-hp {
+        display: none;
+      }
+      .fb-row {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        align-items: center;
+        margin-top: 4px;
+      }
+      .fb-status {
+        margin-right: auto;
+        font-size: 13px;
+        color: var(--sub);
+      }
+      .fb-status.bad {
+        color: #c0392b;
+      }
     </style>
   </head>
   <body data-theme="light">
     <div id="app"></div>
+    <div id="fbOverlay" class="overlay" hidden>
+      <form id="fbForm" class="fb-panel" novalidate>
+        <h2>Send feedback</h2>
+        <p>Spotted a wrong card or have an idea? It goes straight to me.</p>
+        <textarea
+          id="fbMsg"
+          placeholder="Your message"
+          maxlength="3000"
+        ></textarea>
+        <input
+          id="fbEmail"
+          type="email"
+          placeholder="Your email, if you want a reply (optional)"
+        />
+        <input
+          type="checkbox"
+          name="botcheck"
+          class="fb-hp"
+          tabindex="-1"
+          autocomplete="off"
+        />
+        <div class="fb-row">
+          <span id="fbStatus" class="fb-status"></span>
+          <button type="button" id="fbCancel" class="ctrl-btn">Cancel</button>
+          <button type="submit" id="fbSend" class="ctrl-btn primary">
+            Send
+          </button>
+        </div>
+      </form>
+    </div>
     <div id="wordsOverlay" class="overlay" hidden>
       <div class="words-panel">
         <div class="wp-head">
@@ -1209,6 +1311,7 @@
           Choose words
           <span id="wordsSub" class="sub">${wc.on} of ${wc.total} checked</span>
         </button>
+        <button id="fbBtn" class="fb-link">Send feedback</button>
       </div>
     </div>
   `;
@@ -1223,6 +1326,10 @@
         document.getElementById("wordsBtn").onclick = (e) => {
           e.stopPropagation();
           openWords();
+        };
+        document.getElementById("fbBtn").onclick = (e) => {
+          e.stopPropagation();
+          openFeedback();
         };
         document.getElementById("gearBtn").onclick = (e) => {
           e.stopPropagation();
@@ -1245,7 +1352,86 @@
         }
       });
 
+      // ---------- Feedback (sent by email through Web3Forms) ----------
+      const FEEDBACK_KEY = "4807fc44-cc5e-4fa3-8c76-b2b0bebb1275";
+      const fbOverlay = document.getElementById("fbOverlay");
+      const fbForm = document.getElementById("fbForm");
+      const fbMsg = document.getElementById("fbMsg");
+      const fbEmail = document.getElementById("fbEmail");
+      const fbStatus = document.getElementById("fbStatus");
+      const fbSend = document.getElementById("fbSend");
+      let fbOpen = false;
+
+      function openFeedback() {
+        fbOpen = true;
+        fbStatus.textContent = "";
+        fbStatus.className = "fb-status";
+        fbSend.disabled = false;
+        fbOverlay.hidden = false;
+        fbMsg.focus();
+      }
+      function closeFeedback() {
+        fbOpen = false;
+        fbOverlay.hidden = true;
+      }
+      document.getElementById("fbCancel").onclick = closeFeedback;
+      fbMsg.addEventListener("input", () => {
+        if (fbStatus.classList.contains("bad")) fbStatus.textContent = "";
+      });
+      fbOverlay.addEventListener("click", (e) => {
+        if (e.target === fbOverlay) closeFeedback();
+      });
+      fbForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const message = fbMsg.value.trim();
+        if (!message) {
+          fbStatus.textContent = "Write a message first.";
+          fbStatus.className = "fb-status bad";
+          fbMsg.focus();
+          return;
+        }
+        const card = cards.length ? cards[index] : null;
+        const payload = {
+          access_key: FEEDBACK_KEY,
+          subject: "Flashcards feedback",
+          from_name: "flashcards.mridian.dev",
+          message,
+          card_showing: card ? `${card.term} (${card.quiz || ""})` : "none",
+          botcheck: fbForm.botcheck.checked,
+        };
+        const email = fbEmail.value.trim();
+        if (email) payload.email = email;
+        fbSend.disabled = true;
+        fbStatus.textContent = "Sending…";
+        fbStatus.className = "fb-status";
+        try {
+          const r = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json",
+            },
+            body: JSON.stringify(payload),
+          });
+          const data = await r.json().catch(() => ({}));
+          if (!r.ok || data.success === false)
+            throw new Error(data.message || "failed");
+          fbStatus.textContent = "Thanks! Sent.";
+          fbMsg.value = "";
+          fbEmail.value = "";
+          setTimeout(closeFeedback, 1400);
+        } catch (err) {
+          fbStatus.textContent = "Couldn't send. Try again.";
+          fbStatus.className = "fb-status bad";
+          fbSend.disabled = false;
+        }
+      });
+
       document.addEventListener("keydown", (e) => {
+        if (fbOpen) {
+          if (e.key === "Escape") closeFeedback();
+          return;
+        }
         if (wordsOpen) {
           if (e.key === "Escape") closeWords();
           return;
